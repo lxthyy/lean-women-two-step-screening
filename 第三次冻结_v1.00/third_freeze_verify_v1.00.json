@@ -1,0 +1,615 @@
+{
+ "checks": [
+  {
+   "name": "pop M",
+   "calc": 200.79,
+   "exp": 200.79,
+   "ok": true
+  },
+  {
+   "name": "n valid",
+   "calc": 10682,
+   "exp": 10682,
+   "ok": true
+  },
+  {
+   "name": "F1 cases n",
+   "calc": 985,
+   "exp": 985,
+   "ok": true
+  },
+  {
+   "name": "F1 cases M",
+   "calc": 13.82,
+   "exp": 13.82,
+   "ok": true
+  },
+  {
+   "name": "F1 inv n",
+   "calc": 382,
+   "exp": 382,
+   "ok": true
+  },
+  {
+   "name": "F1 inv M",
+   "calc": 5.44,
+   "exp": 5.44,
+   "ok": true
+  },
+  {
+   "name": "F1 inv pct",
+   "calc": 39.4,
+   "exp": 39.4,
+   "ok": true
+  },
+  {
+   "name": "F2 male sens126",
+   "calc": 54.2,
+   "exp": 54.2,
+   "ok": true
+  },
+  {
+   "name": "F2 female sens126",
+   "calc": 34.6,
+   "exp": 34.6,
+   "ok": true
+  },
+  {
+   "name": "F2 female sens116",
+   "calc": 55.7,
+   "exp": 55.7,
+   "ok": true
+  },
+  {
+   "name": "F2 female pos 126",
+   "calc": 2.7,
+   "exp": 2.7,
+   "ok": true
+  },
+  {
+   "name": "F2 female pos 116",
+   "calc": 6.8,
+   "exp": 6.8,
+   "ok": true
+  },
+  {
+   "name": "F2 female pos 114",
+   "calc": 8.5,
+   "exp": 8.5,
+   "ok": true
+  },
+  {
+   "name": "F2 female A1c sens 6.5",
+   "calc": 24.0,
+   "exp": 24.0,
+   "ok": true
+  },
+  {
+   "name": "F2 female A1c sens 6.4",
+   "calc": 27.5,
+   "exp": 27.5,
+   "ok": true
+  },
+  {
+   "name": "F2 female A1c sens 6.2",
+   "calc": 37.4,
+   "exp": 37.4,
+   "ok": true
+  },
+  {
+   "name": "F2 male A1c sens6.5",
+   "calc": 34.7,
+   "exp": 34.7,
+   "ok": true
+  },
+  {
+   "name": "F2 female A1c pos 6.5",
+   "calc": 1.8,
+   "exp": 1.8,
+   "ok": true
+  },
+  {
+   "name": "F2 female A1c pos 6.2",
+   "calc": 4.1,
+   "exp": 4.1,
+   "ok": true
+  },
+  {
+   "name": "F3 140-199 women n",
+   "calc": 948,
+   "exp": 948,
+   "ok": true
+  },
+  {
+   "name": "F3 140-199 women FPG",
+   "calc": 103.6,
+   "exp": 103.6,
+   "ok": true
+  },
+  {
+   "name": "F3 140-199 men n",
+   "calc": 925,
+   "exp": 925,
+   "ok": true
+  },
+  {
+   "name": "F3 140-199 men FPG",
+   "calc": 108.1,
+   "exp": 108.1,
+   "ok": true
+  },
+  {
+   "name": "F3 200-299 women n",
+   "calc": 319,
+   "exp": 319,
+   "ok": true
+  },
+  {
+   "name": "F3 200-299 women FPG",
+   "calc": 116.5,
+   "exp": 116.5,
+   "ok": true
+  },
+  {
+   "name": "F3 200-299 men n",
+   "calc": 311,
+   "exp": 311,
+   "ok": true
+  },
+  {
+   "name": "F3 200-299 men FPG",
+   "calc": 125.1,
+   "exp": 125.1,
+   "ok": true
+  },
+  {
+   "name": "F3 ge300 women n",
+   "calc": 49,
+   "exp": 49,
+   "ok": true
+  },
+  {
+   "name": "F3 ge300 women FPG",
+   "calc": 192.6,
+   "exp": 192.6,
+   "ok": true
+  },
+  {
+   "name": "F3 ge300 men n",
+   "calc": 66,
+   "exp": 66,
+   "ok": true
+  },
+  {
+   "name": "F3 ge300 men FPG",
+   "calc": 218.1,
+   "exp": 218.1,
+   "ok": true
+  },
+  {
+   "name": "F5 45-70 lean pop",
+   "calc": 23.23,
+   "exp": 23.23,
+   "ok": true
+  },
+  {
+   "name": "F5 45-70 lean extra",
+   "calc": 0.396,
+   "exp": 0.396,
+   "ok": true
+  },
+  {
+   "name": "F5 45-70 lean NNT",
+   "calc": 58.6,
+   "exp": 58.6,
+   "ok": true
+  },
+  {
+   "name": "F5 ge71 pop",
+   "calc": 18.33,
+   "exp": 18.33,
+   "ok": true
+  },
+  {
+   "name": "F5 ge71 extra",
+   "calc": 2.085,
+   "exp": 2.085,
+   "ok": true
+  },
+  {
+   "name": "F5 ge71 NNT",
+   "calc": 8.8,
+   "exp": 8.8,
+   "ok": true
+  },
+  {
+   "name": "F5 45-70 ge25 pop",
+   "calc": 60.05,
+   "exp": 60.05,
+   "ok": true
+  },
+  {
+   "name": "F5 45-70 ge25 extra",
+   "calc": 1.998,
+   "exp": 1.998,
+   "ok": true
+  },
+  {
+   "name": "F5 45-70 ge25 NNT",
+   "calc": 30.1,
+   "exp": 30.1,
+   "ok": true
+  },
+  {
+   "name": "F5 35-44 ge25 pop",
+   "calc": 27.58,
+   "exp": 27.58,
+   "ok": true
+  },
+  {
+   "name": "F5 35-44 ge25 extra",
+   "calc": 0.47,
+   "exp": 0.47,
+   "ok": true
+  },
+  {
+   "name": "F5 35-44 ge25 NNT",
+   "calc": 58.7,
+   "exp": 58.7,
+   "ok": true
+  },
+  {
+   "name": "F5 45-70 any pop",
+   "calc": 83.77,
+   "exp": 83.77,
+   "ok": true
+  },
+  {
+   "name": "F5 45-70 any extra",
+   "calc": 2.414,
+   "exp": 2.414,
+   "ok": true
+  },
+  {
+   "name": "F5 45-70 any NNT",
+   "calc": 34.7,
+   "exp": 34.7,
+   "ok": true
+  },
+  {
+   "name": "rule age>=45 tested%",
+   "calc": 50.8,
+   "exp": 50.8,
+   "ok": true
+  },
+  {
+   "name": "rule age>=45 testedM",
+   "calc": 102.1,
+   "exp": 102.1,
+   "ok": true
+  },
+  {
+   "name": "rule age>=45 extraM",
+   "calc": 4.5,
+   "exp": 4.5,
+   "ok": true
+  },
+  {
+   "name": "rule age>=45 per1000",
+   "calc": 44.1,
+   "exp": 44.1,
+   "ok": true
+  },
+  {
+   "name": "rule age>=45 miss%",
+   "calc": 6.8,
+   "exp": 6.8,
+   "ok": true
+  },
+  {
+   "name": "rule age>=45 NNS",
+   "calc": 22.7,
+   "exp": 22.7,
+   "ok": true
+  },
+  {
+   "name": "rule USPSTF tested%",
+   "calc": 43.6,
+   "exp": 43.6,
+   "ok": true
+  },
+  {
+   "name": "rule USPSTF testedM",
+   "calc": 87.63,
+   "exp": 87.63,
+   "ok": true
+  },
+  {
+   "name": "rule USPSTF extraM",
+   "calc": 2.47,
+   "exp": 2.47,
+   "ok": true
+  },
+  {
+   "name": "rule USPSTF per1000",
+   "calc": 28.2,
+   "exp": 28.2,
+   "ok": true
+  },
+  {
+   "name": "rule USPSTF miss%",
+   "calc": 21.5,
+   "exp": 21.5,
+   "ok": true
+  },
+  {
+   "name": "rule USPSTF NNS",
+   "calc": 35.5,
+   "exp": 35.5,
+   "ok": true
+  },
+  {
+   "name": "rule BMI>=30 tested%",
+   "calc": 33.9,
+   "exp": 33.9,
+   "ok": true
+  },
+  {
+   "name": "rule BMI>=30 testedM",
+   "calc": 67.99,
+   "exp": 67.99,
+   "ok": true
+  },
+  {
+   "name": "rule BMI>=30 extraM",
+   "calc": 2.07,
+   "exp": 2.07,
+   "ok": true
+  },
+  {
+   "name": "rule BMI>=30 per1000",
+   "calc": 30.4,
+   "exp": 30.4,
+   "ok": true
+  },
+  {
+   "name": "rule BMI>=30 miss%",
+   "calc": 24.4,
+   "exp": 24.4,
+   "ok": true
+  },
+  {
+   "name": "rule BMI>=30 NNS",
+   "calc": 32.9,
+   "exp": 32.9,
+   "ok": true
+  },
+  {
+   "name": "rule ADA_approx tested%",
+   "calc": 88.0,
+   "exp": 88.0,
+   "ok": true
+  },
+  {
+   "name": "rule ADA_approx testedM",
+   "calc": 176.78,
+   "exp": 176.78,
+   "ok": true
+  },
+  {
+   "name": "rule ADA_approx extraM",
+   "calc": 5.36,
+   "exp": 5.36,
+   "ok": true
+  },
+  {
+   "name": "rule ADA_approx per1000",
+   "calc": 30.3,
+   "exp": 30.3,
+   "ok": true
+  },
+  {
+   "name": "rule ADA_approx miss%",
+   "calc": 0.6,
+   "exp": 0.6,
+   "ok": true
+  },
+  {
+   "name": "rule ADA_approx NNS",
+   "calc": 33.0,
+   "exp": 33.0,
+   "ok": true
+  },
+  {
+   "name": "capture F_lean",
+   "calc": 25.3,
+   "exp": 25.3,
+   "ok": true
+  },
+  {
+   "name": "capture F_nonlean",
+   "calc": 55.1,
+   "exp": 55.1,
+   "ok": true
+  },
+  {
+   "name": "capture M_lean",
+   "calc": 70.4,
+   "exp": 70.4,
+   "ok": true
+  },
+  {
+   "name": "capture M_nonlean",
+   "calc": 71.1,
+   "exp": 71.1,
+   "ok": true
+  },
+  {
+   "name": "additive pp",
+   "calc": -29.1,
+   "exp": -29.1,
+   "ok": true
+  },
+  {
+   "name": "OR ratio",
+   "calc": 0.286,
+   "exp": 0.286,
+   "ok": true
+  },
+  {
+   "name": "treat anydrug",
+   "calc": 51.2,
+   "exp": 51.2,
+   "ok": true
+  },
+  {
+   "name": "treat htn",
+   "calc": 44.5,
+   "exp": 44.5,
+   "ok": true
+  },
+  {
+   "name": "treat ckd",
+   "calc": 32.3,
+   "exp": 32.3,
+   "ok": true
+  },
+  {
+   "name": "treat anyind",
+   "calc": 75.9,
+   "exp": 75.9,
+   "ok": true
+  },
+  {
+   "name": "treat lean women",
+   "calc": 80.2,
+   "exp": 80.2,
+   "ok": true
+  },
+  {
+   "name": "NNT 45-54 F",
+   "calc": 42.9,
+   "exp": 42.9,
+   "ok": true
+  },
+  {
+   "name": "NNT 45-54 M",
+   "calc": 428.7,
+   "exp": 428.7,
+   "ok": true
+  },
+  {
+   "name": "NNT 55-64 F",
+   "calc": 47.2,
+   "exp": 47.2,
+   "ok": true
+  },
+  {
+   "name": "NNT 55-64 M",
+   "calc": 120.5,
+   "exp": 120.5,
+   "ok": true
+  },
+  {
+   "name": "NNT 65-70 F",
+   "calc": 29.9,
+   "exp": 29.9,
+   "ok": true
+  },
+  {
+   "name": "NNT 65-70 M",
+   "calc": 65.3,
+   "exp": 65.3,
+   "ok": true
+  },
+  {
+   "name": "NNT 71+ F",
+   "calc": 9.5,
+   "exp": 9.5,
+   "ok": true
+  },
+  {
+   "name": "NNT 71+ M",
+   "calc": 14.9,
+   "exp": 14.9,
+   "ok": true
+  },
+  {
+   "name": "race White F",
+   "calc": 44.8,
+   "exp": 44.8,
+   "ok": true
+  },
+  {
+   "name": "race White M",
+   "calc": 68.1,
+   "exp": 68.1,
+   "ok": true
+  },
+  {
+   "name": "race Black F",
+   "calc": 72.0,
+   "exp": 72.0,
+   "ok": true
+  },
+  {
+   "name": "race Black M",
+   "calc": 78.6,
+   "exp": 78.6,
+   "ok": true
+  },
+  {
+   "name": "race Mexican F",
+   "calc": 53.0,
+   "exp": 53.0,
+   "ok": true
+  },
+  {
+   "name": "race Mexican M",
+   "calc": 78.6,
+   "exp": 78.6,
+   "ok": true
+  },
+  {
+   "name": "HR all_cause all",
+   "calc": 1.6,
+   "exp": 1.6,
+   "ok": true
+  },
+  {
+   "name": "HR all_cause women",
+   "calc": 1.92,
+   "exp": 1.92,
+   "ok": true
+  },
+  {
+   "name": "HR all_cause men",
+   "calc": 1.33,
+   "exp": 1.33,
+   "ok": true
+  },
+  {
+   "name": "HR cv all",
+   "calc": 1.8,
+   "exp": 1.8,
+   "ok": true
+  },
+  {
+   "name": "HR cv women",
+   "calc": 2.7,
+   "exp": 2.7,
+   "ok": true
+  },
+  {
+   "name": "HR cv men",
+   "calc": 1.19,
+   "exp": 1.19,
+   "ok": true
+  }
+ ],
+ "summary": {
+  "total": 101,
+  "pass": 101,
+  "fail": 0
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "meta": {
+  "weight": "WTSOG2YR/6",
+  "denominator": "all diabetes cases (FPG>=126 or A1c>=6.5 or 2hPG>=200)",
+  "design": "stratified cluster bootstrap: PSUs (SDMVPSU) resampled with replacement within strata (SDMVSTRA); 90 strata, 184 PSUs",
+  "bootstrap": 600,
+  "seed": 20261206,
+  "missing_weight": "treated as 0, as in wtsog_boot_ci_v1.00.py",
+  "bmi_missing": "treated as non-lean"
+ },
+ "cells": {
+  "women_lean": {
+   "n": 77,
+   "point": 25.3,
+   "ci_low": 17.2,
+   "ci_high": 34.3
+  },
+  "women_nonlean": {
+   "n": 374,
+   "point": 55.1,
+   "ci_low": 51.4,
+   "ci_high": 58.7
+  },
+  "men_lean": {
+   "n": 97,
+   "point": 70.4,
+   "ci_low": 62.9,
+   "ci_high": 77.0
+  },
+  "men_nonlean": {
+   "n": 437,
+   "point": 71.1,
+   "ci_low": 67.1,
+   "ci_high": 74.8
+  }
+ },
+ "self_check": {
+  "fields": 4,
+  "fail": 0,
+  "detail": []
+ }
+}

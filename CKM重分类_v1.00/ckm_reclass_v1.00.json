@@ -1,0 +1,175 @@
+{
+ "meta": {
+  "src": "C:\\Users\\lxddz\\Desktop\\科研稿件总库\\12_糖尿病_瘦型女性\\31_瘦型女性_eClin\\复现总包_v1.00\\冻结复现包_v1.00\\数据\\ogtt_dataset_v1.00.csv",
+  "n": 10686,
+  "dysglycaemia_n": 985,
+  "occult_n": 382
+ },
+ "by_stage_before": [
+  {
+   "stage": 0,
+   "n": 1547,
+   "millions": 29.6,
+   "occult_n": 6,
+   "occult_millions": 0.1
+  },
+  {
+   "stage": 1,
+   "n": 2578,
+   "millions": 46.63,
+   "occult_n": 35,
+   "occult_millions": 0.53
+  },
+  {
+   "stage": 2,
+   "n": 5549,
+   "millions": 89.81,
+   "occult_n": 256,
+   "occult_millions": 3.16
+  },
+  {
+   "stage": 3,
+   "n": 120,
+   "millions": 1.38,
+   "occult_n": 13,
+   "occult_millions": 0.15
+  },
+  {
+   "stage": 4,
+   "n": 892,
+   "millions": 12.44,
+   "occult_n": 72,
+   "occult_millions": 0.95
+  }
+ ],
+ "by_stage_after": [
+  {
+   "stage": 0,
+   "n": 1541,
+   "millions": 29.5,
+   "occult_n": 0,
+   "occult_millions": 0.0
+  },
+  {
+   "stage": 1,
+   "n": 2543,
+   "millions": 46.09,
+   "occult_n": 0,
+   "occult_millions": 0.0
+  },
+  {
+   "stage": 2,
+   "n": 5590,
+   "millions": 90.44,
+   "occult_n": 297,
+   "occult_millions": 3.8
+  },
+  {
+   "stage": 3,
+   "n": 120,
+   "millions": 1.38,
+   "occult_n": 13,
+   "occult_millions": 0.15
+  },
+  {
+   "stage": 4,
+   "n": 892,
+   "millions": 12.44,
+   "occult_n": 72,
+   "occult_millions": 0.95
+  }
+ ],
+ "transition": [
+  {
+   "from": 0,
+   "to": 0,
+   "n": 1541,
+   "millions": 29.5
+  },
+  {
+   "from": 0,
+   "to": 2,
+   "n": 6,
+   "millions": 0.1
+  },
+  {
+   "from": 1,
+   "to": 1,
+   "n": 2543,
+   "millions": 46.09
+  },
+  {
+   "from": 1,
+   "to": 2,
+   "n": 35,
+   "millions": 0.53
+  },
+  {
+   "from": 2,
+   "to": 2,
+   "n": 5549,
+   "millions": 89.81
+  },
+  {
+   "from": 3,
+   "to": 3,
+   "n": 120,
+   "millions": 1.38
+  },
+  {
+   "from": 4,
+   "to": 4,
+   "n": 892,
+   "millions": 12.44
+  }
+ ],
+ "upstage": {
+  "n": 41,
+  "millions": 0.63,
+  "pct_of_stage01": 0.83,
+  "pct_of_stage2_after": 0.7,
+  "women_millions": 0.46,
+  "men_millions": 0.17
+ },
+ "occult": {
+  "n": 382,
+  "millions": 4.9,
+  "share_of_all_dysglycaemia_pct": 39.24,
+  "in_stage2_millions": 3.16,
+  "share_of_stage2_dysglycaemia_pct": 34.14,
+  "women_millions": 3.04,
+  "men_millions": 1.86
+ },
+ "qc_vs_frozen_step3": [
+  {
+   "stage": "CKM 0",
+   "calc_millions": 29.6,
+   "frozen_millions": 29.6,
+   "match": true
+  },
+  {
+   "stage": "CKM 1",
+   "calc_millions": 46.63,
+   "frozen_millions": 46.63,
+   "match": true
+  },
+  {
+   "stage": "CKM 2",
+   "calc_millions": 89.81,
+   "frozen_millions": 89.81,
+   "match": true
+  },
+  {
+   "stage": "CKM 3",
+   "calc_millions": 1.38,
+   "frozen_millions": 1.38,
+   "match": true
+  },
+  {
+   "stage": "CKM 4",
+   "calc_millions": 12.44,
+   "frozen_millions": 12.44,
+   "match": true
+  }
+ ]
+}

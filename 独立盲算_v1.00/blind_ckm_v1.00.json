@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "n": 10686
+ },
+ "checks": [
+  {
+   "name": "CKM0 M before",
+   "calc": 29.6,
+   "exp": 29.6,
+   "ok": true
+  },
+  {
+   "name": "CKM1 M before",
+   "calc": 46.63,
+   "exp": 46.63,
+   "ok": true
+  },
+  {
+   "name": "CKM2 M before",
+   "calc": 89.81,
+   "exp": 89.81,
+   "ok": true
+  },
+  {
+   "name": "CKM3 M before",
+   "calc": 1.38,
+   "exp": 1.38,
+   "ok": true
+  },
+  {
+   "name": "CKM4 M before",
+   "calc": 12.44,
+   "exp": 12.44,
+   "ok": true
+  },
+  {
+   "name": "upstage n",
+   "calc": 41,
+   "exp": 41,
+   "ok": true
+  },
+  {
+   "name": "upstage M",
+   "calc": 0.63,
+   "exp": 0.63,
+   "ok": true
+  },
+  {
+   "name": "upstage pct 0-1",
+   "calc": 0.83,
+   "exp": 0.83,
+   "ok": true
+  },
+  {
+   "name": "CKM2 occult M",
+   "calc": 3.16,
+   "exp": 3.16,
+   "ok": true
+  },
+  {
+   "name": "CKM2 occult share",
+   "calc": 34.1,
+   "exp": 34.1,
+   "ok": true
+  },
+  {
+   "name": "HR all occult",
+   "calc": 1.63,
+   "exp": 1.63,
+   "ok": true
+  },
+  {
+   "name": "HR all visible",
+   "calc": 1.92,
+   "exp": 1.92,
+   "ok": true
+  }
+ ],
+ "hrs": [
+  {
+   "group": "all",
+   "var": "occult",
+   "hr": 1.63,
+   "lo": 1.15,
+   "hi": 2.3
+  },
+  {
+   "group": "all",
+   "var": "visible",
+   "hr": 1.92,
+   "lo": 1.4,
+   "hi": 2.64
+  },
+  {
+   "group": "women",
+   "var": "occult",
+   "hr": 1.87,
+   "lo": 1.2,
+   "hi": 2.93
+  },
+  {
+   "group": "women",
+   "var": "visible",
+   "hr": 2.55,
+   "lo": 1.63,
+   "hi": 4.0
+  },
+  {
+   "group": "men",
+   "var": "occult",
+   "hr": 1.42,
+   "lo": 0.83,
+   "hi": 2.45
+  },
+  {
+   "group": "men",
+   "var": "visible",
+   "hr": 1.38,
+   "lo": 0.88,
+   "hi": 2.16
+  }
+ ],
+ "summary": {
+  "total": 12,
+  "pass": 12,
+  "fail": 0
+ }
+}

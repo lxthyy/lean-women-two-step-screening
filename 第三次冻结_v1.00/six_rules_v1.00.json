@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "weight": "WTSOG2YR/6",
+  "n_valid": 10682,
+  "pop_millions": 200.79,
+  "cases_n": 985,
+  "cases_millions": 13.82
+ },
+ "rules": [
+  {
+   "rule": "age>=35 or BMI>=25",
+   "tested_pct": 88.0,
+   "tested_millions": 176.78,
+   "extra_millions": 5.36,
+   "per_1000": 30.3,
+   "missed_pct": 0.6,
+   "nns": 33.0
+  },
+  {
+   "rule": "age 35-70 & BMI>=25",
+   "tested_pct": 43.6,
+   "tested_millions": 87.63,
+   "extra_millions": 2.47,
+   "per_1000": 28.2,
+   "missed_pct": 21.5,
+   "nns": 35.5
+  },
+  {
+   "rule": "age 40-74",
+   "tested_pct": 54.2,
+   "tested_millions": 108.82,
+   "extra_millions": 3.35,
+   "per_1000": 30.7,
+   "missed_pct": 15.2,
+   "nns": 32.5
+  },
+  {
+   "rule": "age>=45 or BMI>=25",
+   "tested_pct": 82.3,
+   "tested_millions": 165.29,
+   "extra_millions": 5.19,
+   "per_1000": 31.4,
+   "missed_pct": 1.9,
+   "nns": 31.9
+  },
+  {
+   "rule": "age>=45",
+   "tested_pct": 50.8,
+   "tested_millions": 102.1,
+   "extra_millions": 4.5,
+   "per_1000": 44.1,
+   "missed_pct": 6.8,
+   "nns": 22.7
+  },
+  {
+   "rule": "BMI>=30",
+   "tested_pct": 33.9,
+   "tested_millions": 67.99,
+   "extra_millions": 2.07,
+   "per_1000": 30.4,
+   "missed_pct": 24.4,
+   "nns": 32.9
+  }
+ ],
+ "self_check": {
+  "fields": 20,
+  "fail": 0,
+  "detail": []
+ }
+}

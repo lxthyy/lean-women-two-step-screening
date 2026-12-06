@@ -1,0 +1,307 @@
+{
+ "by_stage": [
+  {
+   "label": "CKM 0",
+   "n": 1547,
+   "millions": 29.6,
+   "mean_age": 36.7,
+   "occult_pct": 0.3,
+   "occult_millions": 0.1,
+   "fib4_mean": 0.85,
+   "fib4_ge2_67_pct": 0.7,
+   "fli_ge60_pct": 0.1,
+   "ckd_pct": 0.0,
+   "cvd_pct": 0.0,
+   "depressed_pct": 4.7,
+   "death10_pct": 1.2
+  },
+  {
+   "label": "CKM 1",
+   "n": 2578,
+   "millions": 46.63,
+   "mean_age": 40.8,
+   "occult_pct": 1.1,
+   "occult_millions": 0.53,
+   "fib4_mean": 0.9,
+   "fib4_ge2_67_pct": 1.0,
+   "fli_ge60_pct": 31.2,
+   "ckd_pct": 0.0,
+   "cvd_pct": 0.0,
+   "depressed_pct": 4.7,
+   "death10_pct": 2.2
+  },
+  {
+   "label": "CKM 0-1",
+   "n": 4125,
+   "millions": 76.22,
+   "mean_age": 39.2,
+   "occult_pct": 0.8,
+   "occult_millions": 0.63,
+   "fib4_mean": 0.88,
+   "fib4_ge2_67_pct": 0.9,
+   "fli_ge60_pct": 19.2,
+   "ckd_pct": 0.0,
+   "cvd_pct": 0.0,
+   "depressed_pct": 4.7,
+   "death10_pct": 1.8
+  },
+  {
+   "label": "CKM 2",
+   "n": 5549,
+   "millions": 89.81,
+   "mean_age": 49.6,
+   "occult_pct": 3.5,
+   "occult_millions": 3.16,
+   "fib4_mean": 1.14,
+   "fib4_ge2_67_pct": 2.7,
+   "fli_ge60_pct": 57.3,
+   "ckd_pct": 15.1,
+   "cvd_pct": 0.0,
+   "depressed_pct": 7.2,
+   "death10_pct": 6.3
+  },
+  {
+   "label": "CKM 3",
+   "n": 120,
+   "millions": 1.38,
+   "mean_age": 54.2,
+   "occult_pct": 10.5,
+   "occult_millions": 0.15,
+   "fib4_mean": 1.42,
+   "fib4_ge2_67_pct": 10.0,
+   "fli_ge60_pct": 47.5,
+   "ckd_pct": 100.0,
+   "cvd_pct": 0.0,
+   "depressed_pct": 8.9,
+   "death10_pct": 21.1
+  },
+  {
+   "label": "CKM 4",
+   "n": 892,
+   "millions": 12.44,
+   "mean_age": 63.5,
+   "occult_pct": 7.6,
+   "occult_millions": 0.95,
+   "fib4_mean": 1.72,
+   "fib4_ge2_67_pct": 10.6,
+   "fli_ge60_pct": 48.3,
+   "ckd_pct": 32.3,
+   "cvd_pct": 100.0,
+   "depressed_pct": 11.8,
+   "death10_pct": 27.1
+  }
+ ],
+ "occult_within_low_stage": [
+  {
+   "label": "CKM0-1 & occult",
+   "n": 41,
+   "millions": 0.63,
+   "mean_age": 48.5,
+   "occult_pct": 100.0,
+   "occult_millions": 0.63,
+   "fib4_mean": 1.19,
+   "fib4_ge2_67_pct": 4.3,
+   "fli_ge60_pct": 40.8,
+   "ckd_pct": 0.0,
+   "cvd_pct": 0.0,
+   "depressed_pct": 0.5,
+   "death10_pct": 6.9
+  },
+  {
+   "label": "CKM0-1 & no dysglycemia",
+   "n": 4084,
+   "millions": 75.59,
+   "mean_age": 39.1,
+   "occult_pct": 0.0,
+   "occult_millions": 0.0,
+   "fib4_mean": 0.88,
+   "fib4_ge2_67_pct": 0.8,
+   "fli_ge60_pct": 19.0,
+   "ckd_pct": 0.0,
+   "cvd_pct": 0.0,
+   "depressed_pct": 4.7,
+   "death10_pct": 1.8
+  },
+  {
+   "label": "CKM0-1 & occult & women",
+   "n": 31,
+   "millions": 0.46,
+   "mean_age": 50.4,
+   "occult_pct": 100.0,
+   "occult_millions": 0.46,
+   "fib4_mean": 1.23,
+   "fib4_ge2_67_pct": 5.0,
+   "fli_ge60_pct": 42.4,
+   "ckd_pct": 0.0,
+   "cvd_pct": 0.0,
+   "depressed_pct": 0.7,
+   "death10_pct": 8.6
+  },
+  {
+   "label": "CKM0-1 & occult & men",
+   "n": 10,
+   "millions": 0.17,
+   "mean_age": 43.4,
+   "occult_pct": 100.0,
+   "occult_millions": 0.17,
+   "fib4_mean": 1.07,
+   "fib4_ge2_67_pct": 2.6,
+   "fli_ge60_pct": 36.4,
+   "ckd_pct": 0.0,
+   "cvd_pct": 0.0,
+   "depressed_pct": 0.0,
+   "death10_pct": 2.6
+  }
+ ],
+ "within_stage2": [
+  {
+   "label": "CKM2 & occult",
+   "n": 256,
+   "millions": 3.16,
+   "mean_age": 61.8,
+   "occult_pct": 100.0,
+   "occult_millions": 3.16,
+   "fib4_mean": 1.47,
+   "fib4_ge2_67_pct": 6.3,
+   "fli_ge60_pct": 60.5,
+   "ckd_pct": 28.0,
+   "cvd_pct": 0.0,
+   "depressed_pct": 11.8,
+   "death10_pct": 18.3
+  },
+  {
+   "label": "CKM2 & visible diabetes",
+   "n": 482,
+   "millions": 6.11,
+   "mean_age": 55.3,
+   "occult_pct": 0.0,
+   "occult_millions": 0.0,
+   "fib4_mean": 1.33,
+   "fib4_ge2_67_pct": 3.6,
+   "fli_ge60_pct": 75.6,
+   "ckd_pct": 20.8,
+   "cvd_pct": 0.0,
+   "depressed_pct": 7.7,
+   "death10_pct": 13.1
+  },
+  {
+   "label": "CKM2 & no dysglycemia",
+   "n": 4811,
+   "millions": 80.54,
+   "mean_age": 48.7,
+   "occult_pct": 0.0,
+   "occult_millions": 0.0,
+   "fib4_mean": 1.12,
+   "fib4_ge2_67_pct": 2.5,
+   "fli_ge60_pct": 55.8,
+   "ckd_pct": 14.2,
+   "cvd_pct": 0.0,
+   "depressed_pct": 7.0,
+   "death10_pct": 5.3
+  },
+  {
+   "label": "CKM2 & occult & women",
+   "n": 145,
+   "millions": 2.02,
+   "mean_age": 62.0,
+   "occult_pct": 100.0,
+   "occult_millions": 2.02,
+   "fib4_mean": 1.4,
+   "fib4_ge2_67_pct": 5.9,
+   "fli_ge60_pct": 53.7,
+   "ckd_pct": 35.5,
+   "cvd_pct": 0.0,
+   "depressed_pct": 16.4,
+   "death10_pct": 17.2
+  },
+  {
+   "label": "CKM2 & occult & men",
+   "n": 111,
+   "millions": 1.14,
+   "mean_age": 61.5,
+   "occult_pct": 100.0,
+   "occult_millions": 1.14,
+   "fib4_mean": 1.57,
+   "fib4_ge2_67_pct": 7.0,
+   "fli_ge60_pct": 72.5,
+   "ckd_pct": 14.7,
+   "cvd_pct": 0.0,
+   "depressed_pct": 3.6,
+   "death10_pct": 20.1
+  },
+  {
+   "label": "CKM2 & visible & women",
+   "n": 196,
+   "millions": 2.53,
+   "mean_age": 58.6,
+   "occult_pct": 0.0,
+   "occult_millions": 0.0,
+   "fib4_mean": 1.27,
+   "fib4_ge2_67_pct": 2.2,
+   "fli_ge60_pct": 71.5,
+   "ckd_pct": 24.3,
+   "cvd_pct": 0.0,
+   "depressed_pct": 9.0,
+   "death10_pct": 16.4
+  },
+  {
+   "label": "CKM2 & visible & men",
+   "n": 286,
+   "millions": 3.58,
+   "mean_age": 53.0,
+   "occult_pct": 0.0,
+   "occult_millions": 0.0,
+   "fib4_mean": 1.36,
+   "fib4_ge2_67_pct": 4.6,
+   "fli_ge60_pct": 78.5,
+   "ckd_pct": 18.4,
+   "cvd_pct": 0.0,
+   "depressed_pct": 6.8,
+   "death10_pct": 10.8
+  }
+ ],
+ "stage2_age_adjusted_hr": {
+  "all": {
+   "n": 5549,
+   "events": 472,
+   "occult": [
+    1.63,
+    1.14,
+    2.32
+   ],
+   "visible": [
+    1.92,
+    1.42,
+    2.61
+   ]
+  },
+  "women": {
+   "n": 2667,
+   "events": 210,
+   "occult": [
+    1.87,
+    1.17,
+    2.97
+   ],
+   "visible": [
+    2.55,
+    1.66,
+    3.92
+   ]
+  },
+  "men": {
+   "n": 2882,
+   "events": 262,
+   "occult": [
+    1.42,
+    0.82,
+    2.47
+   ],
+   "visible": [
+    1.38,
+    0.9,
+    2.13
+   ]
+  }
+ }
+}

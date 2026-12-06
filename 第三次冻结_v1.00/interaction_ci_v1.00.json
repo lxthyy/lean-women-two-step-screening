@@ -1,0 +1,34 @@
+{
+ "meta": {
+  "weight": "WTSOG2YR/6",
+  "design": "stratified cluster bootstrap, PSUs within SDMVSTRA, rng.integers",
+  "seed": 20261206,
+  "denominator": "all diabetes cases"
+ },
+ "additive_interaction_pp": {
+  "point": -29.1,
+  "ci95_600": [
+   -41.9,
+   -16.4
+  ]
+ },
+ "multiplicative_or_ratio": {
+  "point": 0.286,
+  "ci95_600": [
+   0.14,
+   0.517
+  ]
+ },
+ "replicate_adequacy": {
+  "ci95_2000_additive": [
+   -41.3,
+   -16.5
+  ],
+  "ci95_2000_or_ratio": [
+   0.149,
+   0.514
+  ],
+  "max_endpoint_change_additive_pp": 0.5,
+  "max_endpoint_change_or_ratio": 0.009
+ }
+}

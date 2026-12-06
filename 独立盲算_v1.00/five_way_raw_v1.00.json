@@ -1,0 +1,63 @@
+{
+ "n_csv": 10686,
+ "n_raw": 60936,
+ "vars": [
+  {
+   "var": "RIDAGEYR",
+   "n_compared": 10686,
+   "n_mismatch": 0,
+   "max_abs_diff": 0.0,
+   "match_pct": 100.0
+  },
+  {
+   "var": "RIAGENDR",
+   "n_compared": 10686,
+   "n_mismatch": 0,
+   "max_abs_diff": 0.0,
+   "match_pct": 100.0
+  },
+  {
+   "var": "BMXBMI",
+   "n_compared": 10607,
+   "n_mismatch": 0,
+   "max_abs_diff": 0.0,
+   "match_pct": 100.0
+  },
+  {
+   "var": "LBXGLU",
+   "n_compared": 10686,
+   "n_mismatch": 0,
+   "max_abs_diff": 0.0,
+   "match_pct": 100.0
+  },
+  {
+   "var": "a1c",
+   "n_compared": 10686,
+   "n_mismatch": 0,
+   "max_abs_diff": 0.0,
+   "match_pct": 100.0
+  },
+  {
+   "var": "scr",
+   "n_compared": 10625,
+   "n_mismatch": 0,
+   "max_abs_diff": 0.0,
+   "match_pct": 100.0
+  },
+  {
+   "var": "hgb",
+   "n_compared": 10661,
+   "n_mismatch": 0,
+   "max_abs_diff": 0.0,
+   "match_pct": 100.0
+  },
+  {
+   "var": "WTSAF2YR",
+   "n_compared": 10686,
+   "n_mismatch": 0,
+   "max_abs_diff": 3.637978807091713e-12,
+   "match_pct": 100.0
+  }
+ ],
+ "note": "2hPG/ogtt2h 未比对：原始 OGTT_D–I XPT 缺失（见未闭合项）"
+}

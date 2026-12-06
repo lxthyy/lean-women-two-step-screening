@@ -1,0 +1,1342 @@
+{
+ "A_cohort": {
+  "n": 10686,
+  "pop_millions": 179.9,
+  "mean_age": 46.2,
+  "women_n": 5372,
+  "men_n": 5314,
+  "dysglycaemia_n": 985,
+  "dysglycaemia_pct": 6.94,
+  "hidden_n": 382,
+  "deaths_10y": 884
+ },
+ "A_phenotypes": [
+  {
+   "phenotype": "none",
+   "n": 9701,
+   "millions": 167.38,
+   "pct": 93.06,
+   "mean_age": 45.2,
+   "female_pct": 50.8,
+   "mean_bmi": 28.3,
+   "mean_fpg": 97.9,
+   "mean_a1c": 5.36,
+   "mean_2hpg": 107.0
+  },
+  {
+   "phenotype": "all_three",
+   "n": 191,
+   "millions": 2.31,
+   "pct": 1.29,
+   "mean_age": 55.4,
+   "female_pct": 40.6,
+   "mean_bmi": 34.5,
+   "mean_fpg": 182.0,
+   "mean_a1c": 7.97,
+   "mean_2hpg": 321.3
+  },
+  {
+   "phenotype": "fpg_only",
+   "n": 165,
+   "millions": 2.28,
+   "pct": 1.27,
+   "mean_age": 54.6,
+   "female_pct": 27.2,
+   "mean_bmi": 31.5,
+   "mean_fpg": 131.3,
+   "mean_a1c": 5.72,
+   "mean_2hpg": 143.5
+  },
+  {
+   "phenotype": "a1c_only",
+   "n": 59,
+   "millions": 0.56,
+   "pct": 0.31,
+   "mean_age": 58.9,
+   "female_pct": 46.1,
+   "mean_bmi": 36.4,
+   "mean_fpg": 112.9,
+   "mean_a1c": 6.6,
+   "mean_2hpg": 150.8
+  },
+  {
+   "phenotype": "2h_only",
+   "n": 382,
+   "millions": 4.9,
+   "pct": 2.72,
+   "mean_age": 61.7,
+   "female_pct": 62.0,
+   "mean_bmi": 29.4,
+   "mean_fpg": 109.4,
+   "mean_a1c": 5.72,
+   "mean_2hpg": 224.6
+  },
+  {
+   "phenotype": "two",
+   "n": 188,
+   "millions": 2.43,
+   "pct": 1.35,
+   "mean_age": 60.8,
+   "female_pct": 48.8,
+   "mean_bmi": 32.9,
+   "mean_fpg": 132.6,
+   "mean_a1c": 6.12,
+   "mean_2hpg": 240.9
+  }
+ ],
+ "A_phenotype_hr": [
+  {
+   "label": "all_three",
+   "n": 8734,
+   "events": 614,
+   "hr": 1.448,
+   "lo": 0.901,
+   "hi": 2.327
+  },
+  {
+   "label": "fpg_only",
+   "n": 8719,
+   "events": 599,
+   "hr": 1.338,
+   "lo": 0.769,
+   "hi": 2.328
+  },
+  {
+   "label": "a1c_only",
+   "n": 8626,
+   "events": 592,
+   "hr": 0.696,
+   "lo": 0.247,
+   "hi": 1.957
+  },
+  {
+   "label": "2h_only",
+   "n": 8898,
+   "events": 662,
+   "hr": 1.6,
+   "lo": 1.187,
+   "hi": 2.156
+  },
+  {
+   "label": "two",
+   "n": 8732,
+   "events": 620,
+   "hr": 1.784,
+   "lo": 1.187,
+   "hi": 2.682
+  }
+ ],
+ "B_capture": {
+  "all": {
+   "n": 10686,
+   "cases": 985,
+   "capture": 60.8,
+   "missed": 39.2,
+   "posttest": 2.8,
+   "ci": [
+    58.2,
+    63.2
+   ]
+  },
+  "women": {
+   "n": 5372,
+   "cases": 451,
+   "capture": 49.7,
+   "missed": 50.3,
+   "posttest": 3.4,
+   "ci": [
+    46.5,
+    52.9
+   ]
+  },
+  "men": {
+   "n": 5314,
+   "cases": 534,
+   "capture": 71.1,
+   "missed": 28.9,
+   "posttest": 2.2,
+   "ci": [
+    67.6,
+    74.7
+   ]
+  },
+  "bmi_lt25": {
+   "n": 3313,
+   "cases": 174,
+   "capture": 46.7,
+   "missed": 53.3,
+   "posttest": 1.9,
+   "ci": [
+    39.9,
+    53.7
+   ]
+  },
+  "bmi_25_30": {
+   "n": 3648,
+   "cases": 320,
+   "capture": 50.0,
+   "missed": 50.0,
+   "posttest": 3.3,
+   "ci": [
+    44.4,
+    55.7
+   ]
+  },
+  "bmi_ge30": {
+   "n": 3646,
+   "cases": 473,
+   "capture": 71.7,
+   "missed": 28.3,
+   "posttest": 3.3,
+   "ci": [
+    68.5,
+    74.6
+   ]
+  },
+  "women_lt25": {
+   "n": 1759,
+   "cases": 77,
+   "capture": 24.9,
+   "missed": 75.1,
+   "posttest": 2.4,
+   "ci": [
+    15.4,
+    34.7
+   ]
+  },
+  "men_lt25": {
+   "n": 1554,
+   "cases": 97,
+   "capture": 70.7,
+   "missed": 29.3,
+   "posttest": 1.1,
+   "ci": [
+    63.0,
+    77.0
+   ]
+  },
+  "women_ge25": {
+   "n": 3575,
+   "cases": 365,
+   "capture": 55.1,
+   "missed": 44.9,
+   "posttest": 4.0,
+   "ci": [
+    51.5,
+    58.7
+   ]
+  },
+  "men_ge25": {
+   "n": 3719,
+   "cases": 428,
+   "capture": 71.2,
+   "missed": 28.8,
+   "posttest": 2.6,
+   "ci": [
+    67.4,
+    75.2
+   ]
+  },
+  "women_25_30": {
+   "n": 1567,
+   "cases": 126,
+   "capture": 37.9,
+   "missed": 62.1,
+   "posttest": 4.0,
+   "ci": [
+    29.7,
+    46.8
+   ]
+  },
+  "men_25_30": {
+   "n": 2081,
+   "cases": 194,
+   "capture": 58.9,
+   "missed": 41.1,
+   "posttest": 2.7,
+   "ci": [
+    52.9,
+    65.2
+   ]
+  },
+  "women_ge30": {
+   "n": 2008,
+   "cases": 239,
+   "capture": 63.7,
+   "missed": 36.3,
+   "posttest": 4.0,
+   "ci": [
+    59.7,
+    67.4
+   ]
+  },
+  "men_ge30": {
+   "n": 1638,
+   "cases": 234,
+   "capture": 79.7,
+   "missed": 20.3,
+   "posttest": 2.5,
+   "ci": [
+    74.1,
+    84.5
+   ]
+  },
+  "age_20_34": {
+   "n": 2869,
+   "cases": 47,
+   "capture": 62.9,
+   "missed": 37.1,
+   "posttest": 0.5,
+   "ci": [
+    50.9,
+    76.6
+   ]
+  },
+  "age_35_44": {
+   "n": 1976,
+   "cases": 119,
+   "capture": 63.2,
+   "missed": 36.8,
+   "posttest": 1.7,
+   "ci": [
+    55.5,
+    70.5
+   ]
+  },
+  "age_45_54": {
+   "n": 1932,
+   "cases": 163,
+   "capture": 69.2,
+   "missed": 30.8,
+   "posttest": 2.2,
+   "ci": [
+    62.7,
+    75.6
+   ]
+  },
+  "age_55_64": {
+   "n": 1671,
+   "cases": 207,
+   "capture": 71.1,
+   "missed": 28.9,
+   "posttest": 3.0,
+   "ci": [
+    65.4,
+    76.6
+   ]
+  },
+  "age_ge65": {
+   "n": 2238,
+   "cases": 449,
+   "capture": 49.8,
+   "missed": 50.2,
+   "posttest": 9.6,
+   "ci": [
+    45.7,
+    53.8
+   ]
+  }
+ },
+ "B_among_2hpg": {
+  "n": 745,
+  "missed_pct": 51.9,
+  "women": 60.5,
+  "men": 42.1
+ },
+ "B_diff": {
+  "women_minus_men": -21.4,
+  "women_minus_men_ci": [
+   -26.3,
+   -16.5
+  ],
+  "lean_women_minus_men": -45.8,
+  "lean_women_minus_men_ci": [
+   -56.4,
+   -34.0
+  ],
+  "bmi25_30_diff": -21.0,
+  "bmi25_30_diff_ci": [
+   -29.6,
+   -10.3
+  ],
+  "bmi30_diff": -16.0,
+  "bmi30_diff_ci": [
+   -22.9,
+   -8.8
+  ],
+  "fpg_gap_at_2hpg": 16.6,
+  "a1c_gap_at_2hpg": 0.38
+ },
+ "C_posttest": {
+  "all": 2.8,
+  "women": 3.4,
+  "men": 2.2,
+  "women_lt25": 2.4,
+  "men_lt25": 1.1,
+  "nns_women_lt25": 42.0,
+  "nns_all": 36.0
+ },
+ "D_split_half": {
+  "2005_2010": {
+   "n": 5377,
+   "cases": 513,
+   "all": 56.0,
+   "women": 44.2,
+   "men": 66.9,
+   "diff": -22.7,
+   "women_lt25": 18.2,
+   "men_lt25": 67.6
+  },
+  "2011_2016": {
+   "n": 5309,
+   "cases": 472,
+   "all": 65.7,
+   "women": 55.4,
+   "men": 75.5,
+   "diff": -20.1,
+   "women_lt25": 31.8,
+   "men_lt25": 75.0
+  }
+ },
+ "E_trend": {
+  "slope_pp_per_cycle": 2.93,
+  "missed_slope_pp_per_cycle": -2.93,
+  "sex_diff_range": [
+   12.7,
+   29.8
+  ],
+  "rows": [
+   {
+    "cycle": "2005-06",
+    "capture": 55.2,
+    "missed": 44.8,
+    "women": 43.3,
+    "men": 66.3,
+    "missed_women": 56.7,
+    "missed_men": 33.7,
+    "n": 1495
+   },
+   {
+    "cycle": "2007-08",
+    "capture": 54.7,
+    "missed": 45.3,
+    "women": 46.3,
+    "men": 61.5,
+    "missed_women": 53.7,
+    "missed_men": 38.5,
+    "n": 1823
+   },
+   {
+    "cycle": "2009-10",
+    "capture": 57.8,
+    "missed": 42.2,
+    "women": 43.3,
+    "men": 73.1,
+    "missed_women": 56.7,
+    "missed_men": 26.9,
+    "n": 2059
+   },
+   {
+    "cycle": "2011-12",
+    "capture": 62.8,
+    "missed": 37.2,
+    "women": 51.1,
+    "men": 76.1,
+    "missed_women": 48.9,
+    "missed_men": 23.9,
+    "n": 1806
+   },
+   {
+    "cycle": "2013-14",
+    "capture": 65.6,
+    "missed": 34.4,
+    "women": 58.1,
+    "men": 70.8,
+    "missed_women": 41.9,
+    "missed_men": 29.2,
+    "n": 1862
+   },
+   {
+    "cycle": "2015-16",
+    "capture": 68.1,
+    "missed": 31.9,
+    "women": 57.3,
+    "men": 79.3,
+    "missed_women": 42.7,
+    "missed_men": 20.7,
+    "n": 1641
+   }
+  ]
+ },
+ "F_pathways": [
+  {
+   "pathway": "OGTT for all",
+   "tested_pct": 100.0,
+   "tested_millions": 179.9,
+   "extra_cases_millions": 4.9,
+   "extra_per_100_ogtt": 2.7,
+   "remaining_missed_millions": 0.0,
+   "remaining_missed_pct": 0.0,
+   "ogtt_per_extra_case": 36.7
+  },
+  {
+   "pathway": "age>=35",
+   "tested_pct": 71.2,
+   "tested_millions": 128.1,
+   "extra_cases_millions": 4.63,
+   "extra_per_100_ogtt": 3.6,
+   "remaining_missed_millions": 0.27,
+   "remaining_missed_pct": 2.1,
+   "ogtt_per_extra_case": 27.7
+  },
+  {
+   "pathway": "age>=35 & BMI>=25",
+   "tested_pct": 50.3,
+   "tested_millions": 90.5,
+   "extra_cases_millions": 3.57,
+   "extra_per_100_ogtt": 3.9,
+   "remaining_missed_millions": 1.32,
+   "remaining_missed_pct": 10.6,
+   "ogtt_per_extra_case": 25.4
+  },
+  {
+   "pathway": "age>=45",
+   "tested_pct": 51.7,
+   "tested_millions": 93.0,
+   "extra_cases_millions": 4.04,
+   "extra_per_100_ogtt": 4.3,
+   "remaining_missed_millions": 0.85,
+   "remaining_missed_pct": 6.8,
+   "ogtt_per_extra_case": 23.0
+  },
+  {
+   "pathway": "age>=45 or BMI>=25",
+   "tested_pct": 82.8,
+   "tested_millions": 148.9,
+   "extra_cases_millions": 4.66,
+   "extra_per_100_ogtt": 3.1,
+   "remaining_missed_millions": 0.23,
+   "remaining_missed_pct": 1.9,
+   "ogtt_per_extra_case": 32.0
+  },
+  {
+   "pathway": "age>=45 & BMI>=25",
+   "tested_pct": 36.5,
+   "tested_millions": 65.6,
+   "extra_cases_millions": 3.14,
+   "extra_per_100_ogtt": 4.8,
+   "remaining_missed_millions": 1.75,
+   "remaining_missed_pct": 14.1,
+   "ogtt_per_extra_case": 20.9
+  },
+  {
+   "pathway": "BMI>=30",
+   "tested_pct": 33.8,
+   "tested_millions": 60.8,
+   "extra_cases_millions": 1.84,
+   "extra_per_100_ogtt": 3.0,
+   "remaining_missed_millions": 3.06,
+   "remaining_missed_pct": 24.5,
+   "ogtt_per_extra_case": 33.0
+  }
+ ],
+ "G_mortality": {
+  "all_cause|all|age": {
+   "label": "all_cause|all|age",
+   "n": 10072,
+   "events": 775,
+   "hr": 1.578,
+   "lo": 1.212,
+   "hi": 2.055,
+   "deaths_hidden": 96,
+   "deaths_total": 775
+  },
+  "all_cause|women|age": {
+   "label": "all_cause|women|age",
+   "n": 5131,
+   "events": 318,
+   "hr": 1.917,
+   "lo": 1.351,
+   "hi": 2.722,
+   "deaths_hidden": 50,
+   "deaths_total": 318
+  },
+  "all_cause|men|age": {
+   "label": "all_cause|men|age",
+   "n": 4941,
+   "events": 457,
+   "hr": 1.304,
+   "lo": 0.868,
+   "hi": 1.961,
+   "deaths_hidden": 46,
+   "deaths_total": 457
+  },
+  "all_cause|bmi_lt25|age": {
+   "label": "all_cause|bmi_lt25|age",
+   "n": 3217,
+   "events": 280,
+   "hr": 2.244,
+   "lo": 1.423,
+   "hi": 3.538,
+   "deaths_hidden": 32,
+   "deaths_total": 280
+  },
+  "all_cause|bmi_ge25|age": {
+   "label": "all_cause|bmi_ge25|age",
+   "n": 6855,
+   "events": 495,
+   "hr": 1.393,
+   "lo": 1.006,
+   "hi": 1.93,
+   "deaths_hidden": 64,
+   "deaths_total": 495
+  },
+  "all_cause|women_lt25|age": {
+   "label": "all_cause|women_lt25|age",
+   "n": 1731,
+   "events": 116,
+   "hr": 2.872,
+   "lo": 1.627,
+   "hi": 5.069,
+   "deaths_hidden": 19,
+   "deaths_total": 116
+  },
+  "all_cause|men_lt25|age": {
+   "label": "all_cause|men_lt25|age",
+   "n": 1486,
+   "events": 164,
+   "hr": 1.828,
+   "lo": 0.806,
+   "hi": 4.145,
+   "deaths_hidden": 13,
+   "deaths_total": 164
+  },
+  "all_cause|all|full": {
+   "label": "all_cause|all|full",
+   "n": 8898,
+   "events": 662,
+   "hr": 1.6,
+   "lo": 1.187,
+   "hi": 2.156,
+   "deaths_hidden": 78,
+   "deaths_total": 662
+  },
+  "all_cause|women|full": {
+   "label": "all_cause|women|full",
+   "note": "singular"
+  },
+  "all_cause|men|full": {
+   "label": "all_cause|men|full",
+   "note": "singular"
+  },
+  "cv|all|age": {
+   "label": "cv|all|age",
+   "n": 10072,
+   "events": 243,
+   "hr": 1.71,
+   "lo": 1.092,
+   "hi": 2.676,
+   "deaths_hidden": 34,
+   "deaths_total": 243
+  },
+  "cv|women|age": {
+   "label": "cv|women|age",
+   "n": 5131,
+   "events": 87,
+   "hr": 1.5692651147016249e+119,
+   "lo": 0.0,
+   "hi": Infinity,
+   "deaths_hidden": 18,
+   "deaths_total": 87
+  },
+  "cv|men|age": {
+   "label": "cv|men|age",
+   "n": 4941,
+   "events": 156,
+   "hr": 1.139,
+   "lo": 0.556,
+   "hi": 2.337,
+   "deaths_hidden": 16,
+   "deaths_total": 156
+  },
+  "cv|bmi_lt25|age": {
+   "label": "cv|bmi_lt25|age",
+   "n": 3217,
+   "events": 78,
+   "hr": 2.747,
+   "lo": 1.304,
+   "hi": 5.786,
+   "deaths_hidden": 12,
+   "deaths_total": 78
+  },
+  "cv|bmi_ge25|age": {
+   "label": "cv|bmi_ge25|age",
+   "n": 6855,
+   "events": 165,
+   "hr": 1.403,
+   "lo": 0.798,
+   "hi": 2.467,
+   "deaths_hidden": 22,
+   "deaths_total": 165
+  },
+  "cv|women_lt25|age": {
+   "label": "cv|women_lt25|age",
+   "n": 1731,
+   "events": 32,
+   "hr": 3.41,
+   "lo": 1.289,
+   "hi": 9.019,
+   "deaths_hidden": 6,
+   "deaths_total": 32
+  },
+  "cv|men_lt25|age": {
+   "label": "cv|men_lt25|age",
+   "n": 1486,
+   "events": 46,
+   "hr": 2.606,
+   "lo": 0.775,
+   "hi": 8.763,
+   "deaths_hidden": 6,
+   "deaths_total": 46
+  }
+ },
+ "G_severity": {
+  "2hpg_200_249": {
+   "label": "2hpg_200_249",
+   "n": 10026,
+   "events": 756,
+   "hr": 1.531,
+   "lo": 1.15,
+   "hi": 2.037,
+   "deaths_hidden": 77,
+   "n_hidden": 336
+  },
+  "2hpg_ge250": {
+   "label": "2hpg_ge250",
+   "n": 9736,
+   "events": 698,
+   "hr": 1.904,
+   "lo": 1.031,
+   "hi": 3.518,
+   "deaths_hidden": 19,
+   "n_hidden": 46
+  },
+  "distribution": {
+   "n_hidden": 382,
+   "pct_200_249": 88.7,
+   "pct_ge250": 11.3,
+   "median_2hpg": 219.0
+  }
+ },
+ "H_nhanes3": {
+  "n": 6097,
+  "pop_millions": 70.0,
+  "invisible_pct": 59.4,
+  "dysglycaemia_n": 941,
+  "women": 67.3,
+  "men": 50.1,
+  "diff": 17.2,
+  "diff_ci": [
+   11.1,
+   23.2
+  ],
+  "women_ci": [
+   63.5,
+   70.4
+  ],
+  "men_ci": [
+   45.2,
+   55.1
+  ],
+  "bmi": [
+   {
+    "subgroup": "BMI<25",
+    "n": 2012,
+    "women_pct": 87.7,
+    "men_pct": 58.7,
+    "diff_pp": 29.0,
+    "diff_ci": [
+     18.3,
+     39.8
+    ],
+    "women_ci": [
+     81.9,
+     92.7
+    ],
+    "men_ci": [
+     48.9,
+     68.0
+    ]
+   },
+   {
+    "subgroup": "BMI 25-30",
+    "n": 2310,
+    "women_pct": 73.9,
+    "men_pct": 61.9,
+    "diff_pp": 12.0,
+    "diff_ci": [
+     1.2,
+     22.3
+    ],
+    "women_ci": [
+     67.6,
+     80.3
+    ],
+    "men_ci": [
+     53.7,
+     68.7
+    ]
+   },
+   {
+    "subgroup": "BMI>=30",
+    "n": 1775,
+    "women_pct": 47.9,
+    "men_pct": 32.9,
+    "diff_pp": 15.0,
+    "diff_ci": [
+     5.3,
+     24.3
+    ],
+    "women_ci": [
+     41.3,
+     54.1
+    ],
+    "men_ci": [
+     24.7,
+     41.2
+    ]
+   }
+  ],
+  "by_age": [
+   {
+    "subgroup": "40-54",
+    "n": 2877,
+    "women_pct": 55.9,
+    "men_pct": 37.2,
+    "diff_pp": 18.7,
+    "diff_ci": [
+     5.5,
+     30.9
+    ],
+    "women_ci": [
+     48.2,
+     62.2
+    ],
+    "men_ci": [
+     27.2,
+     46.4
+    ]
+   },
+   {
+    "subgroup": "55-64",
+    "n": 1637,
+    "women_pct": 63.6,
+    "men_pct": 57.7,
+    "diff_pp": 6.0,
+    "diff_ci": [
+     -3.4,
+     15.0
+    ],
+    "women_ci": [
+     55.9,
+     71.2
+    ],
+    "men_ci": [
+     51.0,
+     63.3
+    ]
+   },
+   {
+    "subgroup": "65-74",
+    "n": 1583,
+    "women_pct": 78.8,
+    "men_pct": 53.4,
+    "diff_pp": 25.4,
+    "diff_ci": [
+     17.1,
+     33.6
+    ],
+    "women_ci": [
+     74.8,
+     83.0
+    ],
+    "men_ci": [
+     46.2,
+     61.4
+    ]
+   }
+  ],
+  "main_40_74": {
+   "n": 5871,
+   "n_dysglycaemia": 654,
+   "invisible_share_pct": 35.5,
+   "women_pct": 46.1,
+   "men_pct": 26.1,
+   "diff_pp": 19.9,
+   "diff_ci": [
+    13.7,
+    26.2
+   ],
+   "lean_women_pct": 78.5,
+   "lean_women_ci": [
+    63.1,
+    92.2
+   ],
+   "lean_men_pct": 23.7,
+   "lean_men_ci": [
+    15.4,
+    34.0
+   ]
+  },
+  "mortality": [
+   {
+    "label": "all",
+    "n": 5657,
+    "events": 703,
+    "hr": 1.173,
+    "lo": 0.918,
+    "hi": 1.5,
+    "n_hidden": 502,
+    "events_hidden": 92
+   },
+   {
+    "label": "women",
+    "n": 2918,
+    "events": 271,
+    "hr": 1.217,
+    "lo": 0.849,
+    "hi": 1.745,
+    "n_hidden": 293,
+    "events_hidden": 47
+   },
+   {
+    "label": "men",
+    "n": 2739,
+    "events": 432,
+    "hr": 1.308,
+    "lo": 0.934,
+    "hi": 1.831,
+    "n_hidden": 209,
+    "events_hidden": 45
+   },
+   {
+    "label": "BMI<25",
+    "n": 1949,
+    "events": 296,
+    "hr": 1.011,
+    "lo": 0.655,
+    "hi": 1.56,
+    "n_hidden": 149,
+    "events_hidden": 34
+   },
+   {
+    "label": "women & BMI<25",
+    "n": 1020,
+    "events": 98,
+    "hr": 1.113,
+    "lo": 0.6,
+    "hi": 2.065,
+    "n_hidden": 90,
+    "events_hidden": 15
+   }
+  ],
+  "among_2hpg_positive": [
+   {
+    "sex": "men",
+    "n": 371,
+    "mean_fpg": 123.6,
+    "mean_a1c": 6.2,
+    "mean_2hpg": 254.6,
+    "mean_bmi": 28.4,
+    "mean_age": 59.3
+   },
+   {
+    "sex": "women",
+    "n": 420,
+    "mean_fpg": 117.5,
+    "mean_a1c": 6.11,
+    "mean_2hpg": 257.7,
+    "mean_bmi": 28.6,
+    "mean_age": 60.8
+   }
+  ],
+  "definition_sensitivity": [
+   {
+    "definition": "FPG only",
+    "women": 72.7,
+    "men": 59.8,
+    "diff_pp": 12.9
+   },
+   {
+    "definition": "HbA1c only",
+    "women": 71.4,
+    "men": 57.6,
+    "diff_pp": 13.8
+   }
+  ]
+ },
+ "H_ckm": {
+  "stage2_age_adjusted_hr": {
+   "all": {
+    "n": 5549,
+    "events": 472,
+    "occult": [
+     1.63,
+     1.14,
+     2.32
+    ],
+    "visible": [
+     1.92,
+     1.42,
+     2.61
+    ]
+   },
+   "women": {
+    "n": 2667,
+    "events": 210,
+    "occult": [
+     1.87,
+     1.17,
+     2.97
+    ],
+    "visible": [
+     2.55,
+     1.66,
+     3.92
+    ]
+   },
+   "men": {
+    "n": 2882,
+    "events": 262,
+    "occult": [
+     1.42,
+     0.82,
+     2.47
+    ],
+    "visible": [
+     1.38,
+     0.9,
+     2.13
+    ]
+   }
+  },
+  "within_stage2": [
+   {
+    "label": "CKM2 & occult",
+    "n": 256,
+    "millions": 3.16,
+    "mean_age": 61.8,
+    "occult_pct": 100.0,
+    "occult_millions": 3.16,
+    "fib4_mean": 1.47,
+    "fib4_ge2_67_pct": 6.3,
+    "fli_ge60_pct": 60.5,
+    "ckd_pct": 28.0,
+    "cvd_pct": 0.0,
+    "depressed_pct": 11.8,
+    "death10_pct": 18.3
+   },
+   {
+    "label": "CKM2 & visible diabetes",
+    "n": 482,
+    "millions": 6.11,
+    "mean_age": 55.3,
+    "occult_pct": 0.0,
+    "occult_millions": 0.0,
+    "fib4_mean": 1.33,
+    "fib4_ge2_67_pct": 3.6,
+    "fli_ge60_pct": 75.6,
+    "ckd_pct": 20.8,
+    "cvd_pct": 0.0,
+    "depressed_pct": 7.7,
+    "death10_pct": 13.1
+   },
+   {
+    "label": "CKM2 & no dysglycemia",
+    "n": 4811,
+    "millions": 80.54,
+    "mean_age": 48.7,
+    "occult_pct": 0.0,
+    "occult_millions": 0.0,
+    "fib4_mean": 1.12,
+    "fib4_ge2_67_pct": 2.5,
+    "fli_ge60_pct": 55.8,
+    "ckd_pct": 14.2,
+    "cvd_pct": 0.0,
+    "depressed_pct": 7.0,
+    "death10_pct": 5.3
+   },
+   {
+    "label": "CKM2 & occult & women",
+    "n": 145,
+    "millions": 2.02,
+    "mean_age": 62.0,
+    "occult_pct": 100.0,
+    "occult_millions": 2.02,
+    "fib4_mean": 1.4,
+    "fib4_ge2_67_pct": 5.9,
+    "fli_ge60_pct": 53.7,
+    "ckd_pct": 35.5,
+    "cvd_pct": 0.0,
+    "depressed_pct": 16.4,
+    "death10_pct": 17.2
+   },
+   {
+    "label": "CKM2 & occult & men",
+    "n": 111,
+    "millions": 1.14,
+    "mean_age": 61.5,
+    "occult_pct": 100.0,
+    "occult_millions": 1.14,
+    "fib4_mean": 1.57,
+    "fib4_ge2_67_pct": 7.0,
+    "fli_ge60_pct": 72.5,
+    "ckd_pct": 14.7,
+    "cvd_pct": 0.0,
+    "depressed_pct": 3.6,
+    "death10_pct": 20.1
+   },
+   {
+    "label": "CKM2 & visible & women",
+    "n": 196,
+    "millions": 2.53,
+    "mean_age": 58.6,
+    "occult_pct": 0.0,
+    "occult_millions": 0.0,
+    "fib4_mean": 1.27,
+    "fib4_ge2_67_pct": 2.2,
+    "fli_ge60_pct": 71.5,
+    "ckd_pct": 24.3,
+    "cvd_pct": 0.0,
+    "depressed_pct": 9.0,
+    "death10_pct": 16.4
+   },
+   {
+    "label": "CKM2 & visible & men",
+    "n": 286,
+    "millions": 3.58,
+    "mean_age": 53.0,
+    "occult_pct": 0.0,
+    "occult_millions": 0.0,
+    "fib4_mean": 1.36,
+    "fib4_ge2_67_pct": 4.6,
+    "fli_ge60_pct": 78.5,
+    "ckd_pct": 18.4,
+    "cvd_pct": 0.0,
+    "depressed_pct": 6.8,
+    "death10_pct": 10.8
+   }
+  ],
+  "by_stage": [
+   {
+    "label": "CKM 0",
+    "n": 1547,
+    "millions": 29.6,
+    "mean_age": 36.7,
+    "occult_pct": 0.3,
+    "occult_millions": 0.1,
+    "fib4_mean": 0.85,
+    "fib4_ge2_67_pct": 0.7,
+    "fli_ge60_pct": 0.1,
+    "ckd_pct": 0.0,
+    "cvd_pct": 0.0,
+    "depressed_pct": 4.7,
+    "death10_pct": 1.2
+   },
+   {
+    "label": "CKM 1",
+    "n": 2578,
+    "millions": 46.63,
+    "mean_age": 40.8,
+    "occult_pct": 1.1,
+    "occult_millions": 0.53,
+    "fib4_mean": 0.9,
+    "fib4_ge2_67_pct": 1.0,
+    "fli_ge60_pct": 31.2,
+    "ckd_pct": 0.0,
+    "cvd_pct": 0.0,
+    "depressed_pct": 4.7,
+    "death10_pct": 2.2
+   },
+   {
+    "label": "CKM 0-1",
+    "n": 4125,
+    "millions": 76.22,
+    "mean_age": 39.2,
+    "occult_pct": 0.8,
+    "occult_millions": 0.63,
+    "fib4_mean": 0.88,
+    "fib4_ge2_67_pct": 0.9,
+    "fli_ge60_pct": 19.2,
+    "ckd_pct": 0.0,
+    "cvd_pct": 0.0,
+    "depressed_pct": 4.7,
+    "death10_pct": 1.8
+   },
+   {
+    "label": "CKM 2",
+    "n": 5549,
+    "millions": 89.81,
+    "mean_age": 49.6,
+    "occult_pct": 3.5,
+    "occult_millions": 3.16,
+    "fib4_mean": 1.14,
+    "fib4_ge2_67_pct": 2.7,
+    "fli_ge60_pct": 57.3,
+    "ckd_pct": 15.1,
+    "cvd_pct": 0.0,
+    "depressed_pct": 7.2,
+    "death10_pct": 6.3
+   },
+   {
+    "label": "CKM 3",
+    "n": 120,
+    "millions": 1.38,
+    "mean_age": 54.2,
+    "occult_pct": 10.5,
+    "occult_millions": 0.15,
+    "fib4_mean": 1.42,
+    "fib4_ge2_67_pct": 10.0,
+    "fli_ge60_pct": 47.5,
+    "ckd_pct": 100.0,
+    "cvd_pct": 0.0,
+    "depressed_pct": 8.9,
+    "death10_pct": 21.1
+   },
+   {
+    "label": "CKM 4",
+    "n": 892,
+    "millions": 12.44,
+    "mean_age": 63.5,
+    "occult_pct": 7.6,
+    "occult_millions": 0.95,
+    "fib4_mean": 1.72,
+    "fib4_ge2_67_pct": 10.6,
+    "fli_ge60_pct": 48.3,
+    "ckd_pct": 32.3,
+    "cvd_pct": 100.0,
+    "depressed_pct": 11.8,
+    "death10_pct": 27.1
+   }
+  ]
+ },
+ "I_figures": {
+  "fig1a": [
+   {
+    "band": "20–34",
+    "women": 66.8,
+    "men": 20.9,
+    "nw": 19,
+    "nm": 28
+   },
+   {
+    "band": "35–44",
+    "women": 45.8,
+    "men": 28.4,
+    "nw": 58,
+    "nm": 61
+   },
+   {
+    "band": "45–54",
+    "women": 44.0,
+    "men": 20.8,
+    "nw": 73,
+    "nm": 90
+   },
+   {
+    "band": "55–64",
+    "women": 43.8,
+    "men": 17.1,
+    "nw": 92,
+    "nm": 115
+   },
+   {
+    "band": "65–74",
+    "women": 48.3,
+    "men": 40.1,
+    "nw": 95,
+    "nm": 126
+   },
+   {
+    "band": "75+",
+    "women": 61.2,
+    "men": 48.5,
+    "nw": 114,
+    "nm": 114
+   }
+  ],
+  "fig1b": {
+   "Women": {
+    "fpg": 124.9,
+    "a1c": 6.18,
+    "2hpg": 245.8,
+    "bmi": 31.3
+   },
+   "Men": {
+    "fpg": 141.5,
+    "a1c": 6.55,
+    "2hpg": 262.5,
+    "bmi": 31.5
+   }
+  }
+ },
+ "J_secondary": {
+  "definition_sensitivity": [
+   {
+    "definition": "A1c_only",
+    "men": 44.8,
+    "women": 63.3,
+    "diff": 18.5
+   },
+   {
+    "definition": "FPG_only",
+    "men": 31.3,
+    "women": 54.5,
+    "diff": 23.2
+   },
+   {
+    "definition": "full_FPG+A1c",
+    "men": 28.9,
+    "women": 50.3,
+    "diff": 21.4
+   }
+  ],
+  "logit_interaction": {
+   "n": 967,
+   "term": [
+    "Intercept",
+    "female",
+    "lean",
+    "female:lean",
+    "age"
+   ],
+   "coef": [
+    -1.895,
+    0.655,
+    -0.015,
+    1.297,
+    0.017
+   ],
+   "or": [
+    0.15,
+    1.93,
+    0.99,
+    3.66,
+    1.02
+   ],
+   "p": [
+    0.0,
+    0.0,
+    0.9575,
+    0.001,
+    0.0003
+   ]
+  },
+  "strict_definition": {
+   "n_cases": 34,
+   "women": 20,
+   "men": 14,
+   "lean_women": 7
+  }
+ }
+}

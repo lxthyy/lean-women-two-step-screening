@@ -1,0 +1,73 @@
+{
+ "among_2hpg_positive": [
+  {
+   "sex": "men",
+   "n": 377,
+   "mean_fpg": 141.5,
+   "mean_a1c": 6.55,
+   "mean_2hpg": 262.5,
+   "mean_bmi": 31.5,
+   "mean_age": 58.6
+  },
+  {
+   "sex": "women",
+   "n": 368,
+   "mean_fpg": 124.9,
+   "mean_a1c": 6.18,
+   "mean_2hpg": 245.8,
+   "mean_bmi": 31.3,
+   "mean_age": 61.2
+  }
+ ],
+ "definition_sensitivity": [
+  {
+   "definition": "A1c_only",
+   "men": 44.8,
+   "women": 63.3,
+   "diff": 18.5
+  },
+  {
+   "definition": "FPG_only",
+   "men": 31.3,
+   "women": 54.5,
+   "diff": 23.2
+  },
+  {
+   "definition": "full_FPG+A1c",
+   "men": 28.9,
+   "women": 50.3,
+   "diff": 21.4
+  }
+ ],
+ "logit_interaction": {
+  "n": 967,
+  "term": [
+   "Intercept",
+   "female",
+   "lean",
+   "female:lean",
+   "age"
+  ],
+  "coef": [
+   -1.895,
+   0.655,
+   -0.015,
+   1.297,
+   0.017
+  ],
+  "or": [
+   0.15,
+   1.93,
+   0.99,
+   3.66,
+   1.02
+  ],
+  "p": [
+   0.0,
+   0.0,
+   0.9575,
+   0.001,
+   0.0003
+  ]
+ }
+}

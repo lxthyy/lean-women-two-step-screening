@@ -1,0 +1,55 @@
+{
+ "meta": {
+  "weight": "WTMEC2YR/6 (MEC exam weight)",
+  "universe": "age >=20, not pregnant",
+  "note": "included = frozen analytic cohort (all three tests, no diagnosed diabetes)"
+ },
+ "universe": {
+  "n": 33527,
+  "weighted_millions": 219.13,
+  "age_mean": 47.4,
+  "female_pct": 51.3,
+  "bmi_mean": 28.9,
+  "bmi_ge25_pct": 68.5,
+  "race_pct": {
+   "Mexican American": 8.4,
+   "Other Hispanic": 5.3,
+   "Non-Hispanic White": 67.7,
+   "Non-Hispanic Black": 11.3,
+   "Other/multi": 7.3
+  },
+  "bmi_missing_n": 1722
+ },
+ "included": {
+  "n": 10686,
+  "weighted_millions": 77.18,
+  "age_mean": 46.8,
+  "female_pct": 50.6,
+  "bmi_mean": 28.6,
+  "bmi_ge25_pct": 68.0,
+  "race_pct": {
+   "Mexican American": 8.5,
+   "Other Hispanic": 5.5,
+   "Non-Hispanic White": 69.9,
+   "Non-Hispanic Black": 9.4,
+   "Other/multi": 6.7
+  },
+  "bmi_missing_n": 79
+ },
+ "excluded": {
+  "n": 22841,
+  "weighted_millions": 141.95,
+  "age_mean": 47.8,
+  "female_pct": 51.6,
+  "bmi_mean": 29.0,
+  "bmi_ge25_pct": 68.7,
+  "race_pct": {
+   "Mexican American": 8.3,
+   "Other Hispanic": 5.2,
+   "Non-Hispanic White": 66.4,
+   "Non-Hispanic Black": 12.4,
+   "Other/multi": 7.6
+  },
+  "bmi_missing_n": 1643
+ }
+}

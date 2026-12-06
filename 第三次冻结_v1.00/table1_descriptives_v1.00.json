@@ -1,0 +1,51 @@
+{
+ "meta": {
+  "weight": "WTSOG2YR/6",
+  "denominator": "all adults with valid weight",
+  "groups": "none = no diabetes; detected = FPG>=126 or A1c>=6.5; invisible = 2hPG>=200 with FPG<126 and A1c<6.5"
+ },
+ "groups": {
+  "none": {
+   "n": 9697,
+   "weighted_millions": 186.97,
+   "age_mean": 45.0,
+   "female_pct": 52.1,
+   "bmi_mean": 28.3,
+   "fpg_mean": 97.8,
+   "a1c_mean": 5.36,
+   "twohour_mean": 107.0,
+   "egfr_mean": 98.4,
+   "sbp_mean": 119.6,
+   "any_indication_pct": 36.9,
+   "death10_pct": 4.9
+  },
+  "detected": {
+   "n": 603,
+   "weighted_millions": 8.38,
+   "age_mean": 57.3,
+   "female_pct": 40.8,
+   "bmi_mean": 33.2,
+   "fpg_mean": 145.6,
+   "a1c_mean": 6.6,
+   "twohour_mean": 229.3,
+   "egfr_mean": 91.0,
+   "sbp_mean": 130.7,
+   "any_indication_pct": 75.1,
+   "death10_pct": 16.9
+  },
+  "invisible": {
+   "n": 382,
+   "weighted_millions": 5.44,
+   "age_mean": 61.8,
+   "female_pct": 62.8,
+   "bmi_mean": 29.4,
+   "fpg_mean": 109.5,
+   "a1c_mean": 5.72,
+   "twohour_mean": 224.6,
+   "egfr_mean": 83.1,
+   "sbp_mean": 130.5,
+   "any_indication_pct": 75.9,
+   "death10_pct": 22.6
+  }
+ }
+}

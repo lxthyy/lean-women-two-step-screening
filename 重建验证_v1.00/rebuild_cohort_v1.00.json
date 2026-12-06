@@ -1,0 +1,48 @@
+{
+ "funnel": {
+  "raw": 60936,
+  "age20": 34180,
+  "not_pregnant": 33527,
+  "no_diabetes": 29275,
+  "three_tests_w": 10686
+ },
+ "set": {
+  "frozen": 10686,
+  "rebuilt": 10686,
+  "intersection": 10686,
+  "only_frozen": 0,
+  "only_rebuilt": 0
+ },
+ "vars": [
+  {
+   "var": "RIDAGEYR",
+   "n": 10686,
+   "max_abs_diff": 0.0,
+   "n_diff": 0
+  },
+  {
+   "var": "BMXBMI",
+   "n": 10607,
+   "max_abs_diff": 0.0,
+   "n_diff": 0
+  },
+  {
+   "var": "LBXGLU",
+   "n": 10686,
+   "max_abs_diff": 0.0,
+   "n_diff": 0
+  },
+  {
+   "var": "a1c",
+   "n": 10686,
+   "max_abs_diff": 0.0,
+   "n_diff": 0
+  },
+  {
+   "var": "ogtt2h",
+   "n": 10686,
+   "max_abs_diff": 0.0,
+   "n_diff": 0
+  }
+ ]
+}

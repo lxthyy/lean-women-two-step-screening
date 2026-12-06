@@ -1,0 +1,23 @@
+{
+  "source": "step5_nhanes3_validation.json",
+  "source_sha256": "4987fd57c8ab0f4a6d42dadc55c4e5b790ff969139565652ce9eb88cf97e8fd4",
+  "definition": {
+    "detection_pct": "100 - invisible_share_pct",
+    "stratum": "NHANES III, ages 40-74, 2005-2016 comparison window"
+  },
+  "main_40_74": {
+    "n": 5871,
+    "n_dysglycaemia": 654,
+    "invisible_share_pct": 35.5,
+    "detection_all_pct": 64.5,
+    "invisible_women_pct": 46.1,
+    "detection_women_pct": 53.9,
+    "invisible_men_pct": 26.1,
+    "detection_men_pct": 73.9,
+    "difference_pp": 19.9,
+    "difference_ci": [
+      13.7,
+      26.2
+    ]
+  }
+}

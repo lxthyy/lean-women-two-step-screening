@@ -1,0 +1,241 @@
+{
+ "meta": {
+  "weight": "WTSOG2YR / 6 (OGTT subsample weight)",
+  "n_total": 10686,
+  "n_weight_valid": 10682,
+  "n_weight_missing": 4,
+  "pop_M": 200.79,
+  "source_data": "冻结复现包_v1.00/数据/ogtt_dataset_v1.00.csv",
+  "source_weight": "OGTT_D..I.xpt (CDC), merged on SEQN"
+ },
+ "F1": {
+  "cases_n": 985,
+  "cases_M": 13.82,
+  "invisible_n": 382,
+  "invisible_M": 5.44,
+  "invisible_pct_of_cases": 39.4,
+  "invisible_all_2hpg_ge200": true,
+  "invisible_igt_n": 0
+ },
+ "F2": {
+  "male_sens_126": [
+   54.2,
+   377
+  ],
+  "female_sens_126": [
+   34.6,
+   368
+  ],
+  "female_sens_116": [
+   55.7,
+   368
+  ],
+  "female_positive_rate": {
+   "126": 2.7,
+   "116": 6.8,
+   "114": 8.5
+  },
+  "female_a1c_sens": {
+   "6.2": [
+    37.4,
+    368
+   ],
+   "6.4": [
+    27.5,
+    368
+   ],
+   "6.5": [
+    24.0,
+    368
+   ]
+  },
+  "male_a1c_sens_65": [
+   34.7,
+   377
+  ],
+  "female_a1c_positive_rate": {
+   "6.5": 1.8,
+   "6.2": 4.1
+  }
+ },
+ "F3": {
+  "140-199": {
+   "female": {
+    "n": 948,
+    "fpg": 103.6,
+    "a1c": 5.58
+   },
+   "male": {
+    "n": 925,
+    "fpg": 108.1,
+    "a1c": 5.57
+   },
+   "diff_fpg_rounded": 4.5
+  },
+  "200-299": {
+   "female": {
+    "n": 319,
+    "fpg": 116.5,
+    "a1c": 5.93
+   },
+   "male": {
+    "n": 311,
+    "fpg": 125.1,
+    "a1c": 6.04
+   },
+   "diff_fpg_rounded": 8.6
+  },
+  ">=300": {
+   "female": {
+    "n": 49,
+    "fpg": 192.6,
+    "a1c": 8.15
+   },
+   "male": {
+    "n": 66,
+    "fpg": 218.1,
+    "a1c": 8.95
+   },
+   "diff_fpg_rounded": 25.5
+  }
+ },
+ "F5": {
+  "45_70_lean": {
+   "n": 1177,
+   "pop_M": 23.23,
+   "inv_M": 0.396,
+   "nnt": 58.6
+  },
+  "ge71": {
+   "n": 1418,
+   "pop_M": 18.33,
+   "inv_M": 2.085,
+   "nnt": 8.8
+  },
+  "45_70_ge25": {
+   "n": 3214,
+   "pop_M": 60.05,
+   "inv_M": 1.998,
+   "nnt": 30.1
+  },
+  "35_44_ge25": {
+   "n": 1410,
+   "pop_M": 27.58,
+   "inv_M": 0.47,
+   "nnt": 58.7
+  },
+  "45_70_any": {
+   "n": 4423,
+   "pop_M": 83.77,
+   "inv_M": 2.414,
+   "nnt": 34.7
+  },
+  "net": {
+   "pop_M": 14.46,
+   "inv_M": 2.03,
+   "marginal_nnt": 7.1
+  }
+ },
+ "rules": {
+  "age>=45": {
+   "tested_pct": 50.8,
+   "tested_M": 102.1,
+   "extra_M": 4.5,
+   "per_1000": 44.1,
+   "miss_pct": 6.8,
+   "nns": 22.7
+  },
+  "USPSTF": {
+   "tested_pct": 43.6,
+   "tested_M": 87.63,
+   "extra_M": 2.47,
+   "per_1000": 28.2,
+   "miss_pct": 21.5,
+   "nns": 35.5
+  },
+  "BMI>=30": {
+   "tested_pct": 33.9,
+   "tested_M": 67.99,
+   "extra_M": 2.07,
+   "per_1000": 30.4,
+   "miss_pct": 24.4,
+   "nns": 32.9
+  },
+  "ADA_approx": {
+   "tested_pct": 88.0,
+   "tested_M": 176.78,
+   "extra_M": 5.36,
+   "per_1000": 30.3,
+   "miss_pct": 0.6,
+   "nns": 33.0
+  }
+ },
+ "interaction": {
+  "capture": {
+   "F_lean": 25.3,
+   "F_nonlean": 55.1,
+   "M_lean": 70.4,
+   "M_nonlean": 71.1
+  },
+  "additive_pp": -29.1,
+  "rr_ratio": 0.464,
+  "or_ratio": 0.286
+ },
+ "treatment": {
+  "any_drug": 51.2,
+  "hypertension": 44.5,
+  "ckd": 32.3,
+  "at_least_one": 75.9,
+  "lean_women_at_least_one": 80.2
+ },
+ "nnt_by_age": {
+  "45-54_female": {
+   "pop_M": 6.7,
+   "inv_M": 0.156,
+   "nnt": 42.9
+  },
+  "45-54_male": {
+   "pop_M": 4.0,
+   "inv_M": 0.009,
+   "nnt": 428.7
+  },
+  "55-64_female": {
+   "pop_M": 4.68,
+   "inv_M": 0.099,
+   "nnt": 47.2
+  },
+  "55-64_male": {
+   "pop_M": 4.17,
+   "inv_M": 0.035,
+   "nnt": 120.5
+  },
+  "65-70_female": {
+   "pop_M": 2.24,
+   "inv_M": 0.075,
+   "nnt": 29.9
+  },
+  "65-70_male": {
+   "pop_M": 1.43,
+   "inv_M": 0.022,
+   "nnt": 65.3
+  },
+  "71-200_female": {
+   "pop_M": 3.71,
+   "inv_M": 0.39,
+   "nnt": 9.5
+  },
+  "71-200_male": {
+   "pop_M": 2.4,
+   "inv_M": 0.162,
+   "nnt": 14.9
+  }
+ },
+ "race": {
+  "NH_White_female": 44.8,
+  "NH_White_male": 68.1,
+  "NH_Black_female": 72.0,
+  "NH_Black_male": 78.6,
+  "Mexican_American_female": 53.0,
+  "Mexican_American_male": 78.6
+ }
+}

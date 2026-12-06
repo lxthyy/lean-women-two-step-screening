@@ -1,0 +1,29 @@
+{
+ "n_csv": 10686,
+ "n_matched_mort": 10679,
+ "mortstat": {
+  "n": 10679,
+  "n_diff": 0,
+  "max_abs_diff": 0.0
+ },
+ "permth": {
+  "n": 10679,
+  "n_diff": 0,
+  "max_abs_diff": 0.0
+ },
+ "ucod": {
+  "n": 1034,
+  "n_diff": 0,
+  "max_abs_diff": 0.0
+ },
+ "t10": {
+  "n": 10679,
+  "n_diff": 0,
+  "max_abs_diff": 0.0
+ },
+ "ev": {
+  "n": 10679,
+  "n_diff": 0,
+  "max_abs_diff": 0.0
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "all_cause|all|age": {
+  "label": "all_cause|all|age",
+  "n": 10072,
+  "events": 775,
+  "hr": 1.599,
+  "lo": 1.228,
+  "hi": 2.082
+ },
+ "all_cause|women|age": {
+  "label": "all_cause|women|age",
+  "n": 5131,
+  "events": 318,
+  "hr": 1.924,
+  "lo": 1.352,
+  "hi": 2.738
+ },
+ "all_cause|men|age": {
+  "label": "all_cause|men|age",
+  "n": 4941,
+  "events": 457,
+  "hr": 1.331,
+  "lo": 0.889,
+  "hi": 1.994
+ },
+ "cv|all|age": {
+  "label": "cv|all|age",
+  "n": 10072,
+  "events": 243,
+  "hr": 1.801,
+  "lo": 1.158,
+  "hi": 2.803
+ },
+ "cv|women|age": {
+  "label": "cv|women|age",
+  "n": 5131,
+  "events": 87,
+  "hr": 2.698,
+  "lo": 1.5,
+  "hi": 4.854
+ },
+ "cv|men|age": {
+  "label": "cv|men|age",
+  "n": 4941,
+  "events": 156,
+  "hr": 1.188,
+  "lo": 0.586,
+  "hi": 2.409
+ }
+}

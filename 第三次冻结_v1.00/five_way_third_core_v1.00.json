@@ -1,0 +1,759 @@
+{
+ "checks": [
+  {
+   "name": "pop M",
+   "A": 200.79,
+   "B": 200.79,
+   "exp": 200.79,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "valid n",
+   "A": 10682,
+   "B": 10682,
+   "exp": 10682,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "cases M",
+   "A": 13.82,
+   "B": 13.82,
+   "exp": 13.82,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "hidden M",
+   "A": 5.44,
+   "B": 5.44,
+   "exp": 5.44,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "hidden pct",
+   "A": 39.4,
+   "B": 39.4,
+   "exp": 39.4,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "hidden n",
+   "A": 382,
+   "B": 382,
+   "exp": 382,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F2 men sens126",
+   "A": 54.2,
+   "B": 54.2,
+   "exp": 54.2,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F2 women sens126",
+   "A": 34.6,
+   "B": 34.6,
+   "exp": 34.6,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F2 women sens116",
+   "A": 55.7,
+   "B": 55.7,
+   "exp": 55.7,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F2 women FPG pos 126",
+   "A": 2.7,
+   "B": 2.7,
+   "exp": 2.7,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F2 women FPG pos 116",
+   "A": 6.8,
+   "B": 6.8,
+   "exp": 6.8,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F2 women FPG pos 114",
+   "A": 8.5,
+   "B": 8.5,
+   "exp": 8.5,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F3 140-199 women FPG",
+   "A": 103.6,
+   "B": 103.6,
+   "exp": 103.6,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F3 140-199 women n",
+   "A": 948,
+   "B": 948,
+   "exp": 948,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F3 140-199 men FPG",
+   "A": 108.1,
+   "B": 108.1,
+   "exp": 108.1,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F3 140-199 men n",
+   "A": 925,
+   "B": 925,
+   "exp": 925,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F3 200-299 women FPG",
+   "A": 116.5,
+   "B": 116.5,
+   "exp": 116.5,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F3 200-299 women n",
+   "A": 319,
+   "B": 319,
+   "exp": 319,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F3 200-299 men FPG",
+   "A": 125.1,
+   "B": 125.1,
+   "exp": 125.1,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F3 200-299 men n",
+   "A": 311,
+   "B": 311,
+   "exp": 311,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F3 ge300 women FPG",
+   "A": 192.6,
+   "B": 192.6,
+   "exp": 192.6,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F3 ge300 women n",
+   "A": 49,
+   "B": 49,
+   "exp": 49,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F3 ge300 men FPG",
+   "A": 218.1,
+   "B": 218.1,
+   "exp": 218.1,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F3 ge300 men n",
+   "A": 66,
+   "B": 66,
+   "exp": 66,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F4 drug capture",
+   "A": 55.3,
+   "B": 55.3,
+   "exp": null,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F4 drug posttest",
+   "A": 7.0,
+   "B": 7.0,
+   "exp": null,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F4 nodrug capture",
+   "A": 65.0,
+   "B": 65.0,
+   "exp": null,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F4 nodrug posttest",
+   "A": 1.7,
+   "B": 1.7,
+   "exp": null,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F5 45-70 lean pop",
+   "A": 23.23,
+   "B": 23.23,
+   "exp": 23.23,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F5 45-70 lean extra",
+   "A": 0.396,
+   "B": 0.396,
+   "exp": 0.396,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F5 45-70 lean NNT",
+   "A": 58.6,
+   "B": 58.6,
+   "exp": 58.6,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F5 ge71 pop",
+   "A": 18.33,
+   "B": 18.33,
+   "exp": 18.33,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F5 ge71 extra",
+   "A": 2.085,
+   "B": 2.085,
+   "exp": 2.085,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F5 ge71 NNT",
+   "A": 8.8,
+   "B": 8.8,
+   "exp": 8.8,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F5 45-70 ge25 pop",
+   "A": 60.05,
+   "B": 60.05,
+   "exp": 60.05,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F5 45-70 ge25 extra",
+   "A": 1.998,
+   "B": 1.998,
+   "exp": 1.998,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F5 45-70 ge25 NNT",
+   "A": 30.1,
+   "B": 30.1,
+   "exp": 30.1,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F5 35-44 ge25 pop",
+   "A": 27.58,
+   "B": 27.58,
+   "exp": 27.58,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F5 35-44 ge25 extra",
+   "A": 0.47,
+   "B": 0.47,
+   "exp": 0.47,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F5 35-44 ge25 NNT",
+   "A": 58.7,
+   "B": 58.7,
+   "exp": 58.7,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F5 45-70 any pop",
+   "A": 83.77,
+   "B": 83.77,
+   "exp": 83.77,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F5 45-70 any extra",
+   "A": 2.414,
+   "B": 2.414,
+   "exp": 2.414,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "F5 45-70 any NNT",
+   "A": 34.7,
+   "B": 34.7,
+   "exp": 34.7,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule age>=45 tested%",
+   "A": 50.8,
+   "B": 50.8,
+   "exp": 50.8,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule age>=45 testedM",
+   "A": 102.1,
+   "B": 102.1,
+   "exp": 102.1,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule age>=45 extraM",
+   "A": 4.499,
+   "B": 4.499,
+   "exp": 4.5,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule age>=45 per1000",
+   "A": 44.1,
+   "B": 44.1,
+   "exp": 44.1,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule age>=45 miss%",
+   "A": 6.8,
+   "B": 6.8,
+   "exp": 6.8,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule age>=45 NNS",
+   "A": 22.7,
+   "B": 22.7,
+   "exp": 22.7,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule USPSTF tested%",
+   "A": 43.6,
+   "B": 43.6,
+   "exp": 43.6,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule USPSTF testedM",
+   "A": 87.63,
+   "B": 87.63,
+   "exp": 87.63,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule USPSTF extraM",
+   "A": 2.468,
+   "B": 2.468,
+   "exp": 2.47,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule USPSTF per1000",
+   "A": 28.2,
+   "B": 28.2,
+   "exp": 28.2,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule USPSTF miss%",
+   "A": 21.5,
+   "B": 21.5,
+   "exp": 21.5,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule USPSTF NNS",
+   "A": 35.5,
+   "B": 35.5,
+   "exp": 35.5,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule BMI>=30 tested%",
+   "A": 33.9,
+   "B": 33.9,
+   "exp": 33.9,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule BMI>=30 testedM",
+   "A": 67.99,
+   "B": 67.99,
+   "exp": 67.99,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule BMI>=30 extraM",
+   "A": 2.068,
+   "B": 2.068,
+   "exp": 2.07,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule BMI>=30 per1000",
+   "A": 30.4,
+   "B": 30.4,
+   "exp": 30.4,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule BMI>=30 miss%",
+   "A": 24.4,
+   "B": 24.4,
+   "exp": 24.4,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule BMI>=30 NNS",
+   "A": 32.9,
+   "B": 32.9,
+   "exp": 32.9,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule ADA tested%",
+   "A": 88.0,
+   "B": 88.0,
+   "exp": 88.0,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule ADA testedM",
+   "A": 176.78,
+   "B": 176.78,
+   "exp": 176.78,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule ADA extraM",
+   "A": 5.358,
+   "B": 5.358,
+   "exp": 5.36,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule ADA per1000",
+   "A": 30.3,
+   "B": 30.3,
+   "exp": 30.3,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule ADA miss%",
+   "A": 0.6,
+   "B": 0.6,
+   "exp": 0.6,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "rule ADA NNS",
+   "A": 33.0,
+   "B": 33.0,
+   "exp": 33.0,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "capture F_lean",
+   "A": 25.3,
+   "B": 25.3,
+   "exp": 25.3,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "capture M_lean",
+   "A": 70.4,
+   "B": 70.4,
+   "exp": 70.4,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "capture F_nonlean",
+   "A": 55.1,
+   "B": 55.1,
+   "exp": 55.1,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "capture M_nonlean",
+   "A": 71.1,
+   "B": 71.1,
+   "exp": 71.1,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "treat anydrug",
+   "A": 51.2,
+   "B": 51.2,
+   "exp": 51.2,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "treat htn",
+   "A": 44.5,
+   "B": 44.5,
+   "exp": 44.5,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "treat ckd",
+   "A": 32.3,
+   "B": 32.3,
+   "exp": 32.3,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "treat anyind",
+   "A": 75.9,
+   "B": 75.9,
+   "exp": 75.9,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "treat lean women",
+   "A": 80.2,
+   "B": 80.2,
+   "exp": 80.2,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "NNT 45-54F",
+   "A": 42.9,
+   "B": 42.9,
+   "exp": 42.9,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "NNT 45-54M",
+   "A": 428.7,
+   "B": 428.7,
+   "exp": 428.7,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "NNT 55-64F",
+   "A": 47.2,
+   "B": 47.2,
+   "exp": 47.2,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "NNT 55-64M",
+   "A": 120.5,
+   "B": 120.5,
+   "exp": 120.5,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "NNT 65-70F",
+   "A": 29.9,
+   "B": 29.9,
+   "exp": 29.9,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "NNT 65-70M",
+   "A": 65.3,
+   "B": 65.3,
+   "exp": 65.3,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "NNT 71+F",
+   "A": 9.5,
+   "B": 9.5,
+   "exp": 9.5,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "NNT 71+M",
+   "A": 14.9,
+   "B": 14.9,
+   "exp": 14.9,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "race White F",
+   "A": 44.8,
+   "B": 44.8,
+   "exp": 44.8,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "race White M",
+   "A": 68.1,
+   "B": 68.1,
+   "exp": 68.1,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "race Black F",
+   "A": 72.0,
+   "B": 72.0,
+   "exp": 72.0,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "race Black M",
+   "A": 78.6,
+   "B": 78.6,
+   "exp": 78.6,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "race Mexican F",
+   "A": 53.0,
+   "B": 53.0,
+   "exp": 53.0,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "race Mexican M",
+   "A": 78.6,
+   "B": 78.6,
+   "exp": 78.6,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "I hidden=5.44",
+   "A": 5.44,
+   "B": 5.44,
+   "exp": null,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "I cases=13.82",
+   "A": 13.82,
+   "B": 13.82,
+   "exp": null,
+   "AB": true,
+   "EXP": true
+  },
+  {
+   "name": "I 5 stages=pop",
+   "A": 200.78000000000003,
+   "B": 200.78,
+   "exp": null,
+   "AB": true,
+   "EXP": true
+  }
+ ],
+ "external": {
+  "pop_M": 200.79,
+  "cases_M": 13.82,
+  "hidden_pct": 39.4,
+  "note": "population ~200M; undiagnosed diabetes 5-15M; isolated post-load 20-45%"
+ },
+ "summary": {
+  "total": 93,
+  "AB_fail": 0,
+  "EXP_fail": 0
+ }
+}

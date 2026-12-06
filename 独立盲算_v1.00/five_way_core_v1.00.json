@@ -1,0 +1,585 @@
+{
+ "rows": [
+  {
+   "name": "sum w M",
+   "A": 179.85,
+   "B": 179.85,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "n",
+   "A": 10686,
+   "B": 10686,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "diabetes n",
+   "A": 985,
+   "B": 985,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "diabetes M",
+   "A": 12.47,
+   "B": 12.47,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "hidden n",
+   "A": 382,
+   "B": 382,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "hidden M",
+   "A": 4.9,
+   "B": 4.9,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "hidden share %",
+   "A": 39.2,
+   "B": 39.2,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F2 men FPG>=126 sens",
+   "A": 54.32414980658835,
+   "B": 54.32414980658835,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F2 women FPG>=126 sens",
+   "A": 34.41986939785892,
+   "B": 34.41986939785892,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F2 women FPG>=116 sens",
+   "A": 55.46218627849302,
+   "B": 55.46218627849302,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F2 women FPG>=126 pos%",
+   "A": 2.7331686128336647,
+   "B": 2.7331686128336647,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F2 women FPG>=116 pos%",
+   "A": 6.886929996106093,
+   "B": 6.886929996106093,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F3 140-199 women FPG",
+   "A": 103.58042727209406,
+   "B": 103.58042727209406,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F3 140-199 women n",
+   "A": 948,
+   "B": 948,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F3 140-199 men FPG",
+   "A": 108.11736554992356,
+   "B": 108.11736554992356,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F3 140-199 men n",
+   "A": 925,
+   "B": 925,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F3 200-299 women FPG",
+   "A": 116.46443784479992,
+   "B": 116.46443784479992,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F3 200-299 women n",
+   "A": 319,
+   "B": 319,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F3 200-299 men FPG",
+   "A": 125.1284231172952,
+   "B": 125.1284231172952,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F3 200-299 men n",
+   "A": 311,
+   "B": 311,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F3 ge300 women FPG",
+   "A": 192.1202067750556,
+   "B": 192.1202067750556,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F3 ge300 women n",
+   "A": 49,
+   "B": 49,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F3 ge300 men FPG",
+   "A": 219.00196743421944,
+   "B": 219.00196743421944,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F3 ge300 men n",
+   "A": 66,
+   "B": 66,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F4 drug pop M",
+   "A": 39.1,
+   "B": 39.1,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F4 drug capture",
+   "A": 55.6,
+   "B": 55.6,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F4 drug posttest",
+   "A": 6.9,
+   "B": 6.9,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F4 nodrug pop M",
+   "A": 140.8,
+   "B": 140.8,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F4 nodrug capture",
+   "A": 65.0,
+   "B": 65.0,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F4 nodrug posttest",
+   "A": 1.8,
+   "B": 1.8,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F5 45-70 BMI<25 pop",
+   "A": 21.24,
+   "B": 21.24,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F5 45-70 BMI<25 extra",
+   "A": 0.36,
+   "B": 0.36,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F5 45-70 BMI<25 NNT",
+   "A": 59.4,
+   "B": 59.4,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F5 age>=71 pop",
+   "A": 16.4,
+   "B": 16.4,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F5 age>=71 extra",
+   "A": 1.87,
+   "B": 1.87,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F5 age>=71 NNT",
+   "A": 8.8,
+   "B": 8.8,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F5 45-70 BMI>=25 pop",
+   "A": 54.95,
+   "B": 54.95,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F5 45-70 BMI>=25 extra",
+   "A": 1.8,
+   "B": 1.8,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F5 45-70 BMI>=25 NNT",
+   "A": 30.6,
+   "B": 30.6,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F5 35-44 BMI>=25 pop",
+   "A": 24.9,
+   "B": 24.9,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F5 35-44 BMI>=25 extra",
+   "A": 0.43,
+   "B": 0.43,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F5 35-44 BMI>=25 NNT",
+   "A": 57.9,
+   "B": 57.9,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F5 45-70 any pop",
+   "A": 76.65,
+   "B": 76.65,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F5 45-70 any extra",
+   "A": 2.17,
+   "B": 2.17,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "F5 45-70 any NNT",
+   "A": 35.3,
+   "B": 35.3,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "rule age>=45 tested%",
+   "A": 51.7,
+   "B": 51.7,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "rule age>=45 extra M",
+   "A": 4.04,
+   "B": 4.04,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "rule age>=45 NNT",
+   "A": 23.0,
+   "B": 23.0,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "rule USPSTF tested%",
+   "A": 44.4,
+   "B": 44.4,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "rule USPSTF extra M",
+   "A": 2.23,
+   "B": 2.23,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "rule USPSTF NNT",
+   "A": 35.8,
+   "B": 35.8,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "rule BMI>=30 tested%",
+   "A": 33.8,
+   "B": 33.8,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "rule BMI>=30 extra M",
+   "A": 1.84,
+   "B": 1.84,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "rule BMI>=30 NNT",
+   "A": 33.0,
+   "B": 33.0,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "B1 lean women",
+   "A": 24.9,
+   "B": 24.9,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "B1 lean men",
+   "A": 70.7,
+   "B": 70.7,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "B1 nonlean women",
+   "A": 54.9,
+   "B": 54.9,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "B1 nonlean men",
+   "A": 71.2,
+   "B": 71.2,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "treat anydrug",
+   "A": 50.8,
+   "B": 50.8,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "treat any indication",
+   "A": 75.8,
+   "B": 75.8,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "identity age>=45 extra+miss=hidden",
+   "A": 4.9,
+   "B": 4.9,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "identity USPSTF extra+miss=hidden",
+   "A": 4.9,
+   "B": 4.9,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  },
+  {
+   "name": "identity BMI>=30 extra+miss=hidden",
+   "A": 4.9,
+   "B": 4.9,
+   "AB_match": true,
+   "identity": true,
+   "external": true,
+   "score": 4
+  }
+ ],
+ "ext_notes": {
+  "sum w M": "NHANES 2005-2016 20+ 约 180M",
+  "diabetes M": "美国 20+ 未诊断糖尿病含 OGTT 约 5-15M",
+  "hidden share %": "isolated post-load 文献约 20-45%",
+  "F2 men FPG>=126 sens": "男性 FPG 敏感性高于女性（文献一致）",
+  "F2 women FPG>=126 sens": "女性 FPG 敏感性低于男性（文献一致）",
+  "CKM2 M": "CKM stage 2 约占成人 50%（文献 40-60%）"
+ },
+ "summary": {
+  "total": 63,
+  "AB_all_match": true,
+  "min_score": 4,
+  "fails": []
+ }
+}

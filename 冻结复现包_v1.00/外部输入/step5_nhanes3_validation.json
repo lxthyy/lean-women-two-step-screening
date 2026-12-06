@@ -1,0 +1,286 @@
+{
+ "n": 6097,
+ "population_millions": 70.0,
+ "age_mean": 54.1,
+ "phenotypes": [
+  {
+   "phenotype": "all three",
+   "n": 156,
+   "pct": 1.76,
+   "millions": 1.23
+  },
+  {
+   "phenotype": "FPG only",
+   "n": 62,
+   "pct": 0.77,
+   "millions": 0.54
+  },
+  {
+   "phenotype": "HbA1c only",
+   "n": 78,
+   "pct": 0.65,
+   "millions": 0.46
+  },
+  {
+   "phenotype": "2hPG only",
+   "n": 502,
+   "pct": 7.06,
+   "millions": 4.95
+  },
+  {
+   "phenotype": "two tests",
+   "n": 143,
+   "pct": 1.66,
+   "millions": 1.16
+  }
+ ],
+ "overall": {
+  "n_dysglycaemia": 941,
+  "invisible_share_pct": 59.4
+ },
+ "sex": {
+  "women_pct": 67.3,
+  "men_pct": 50.1,
+  "women_ci": [
+   63.5,
+   70.4
+  ],
+  "men_ci": [
+   45.2,
+   55.1
+  ],
+  "diff_pp": 17.2,
+  "diff_ci": [
+   11.1,
+   23.2
+  ],
+  "n_women": 3111,
+  "n_men": 2986
+ },
+ "by_bmi": [
+  {
+   "subgroup": "BMI<25",
+   "n": 2012,
+   "women_pct": 87.7,
+   "men_pct": 58.7,
+   "diff_pp": 29.0,
+   "diff_ci": [
+    18.3,
+    39.8
+   ],
+   "women_ci": [
+    81.9,
+    92.7
+   ],
+   "men_ci": [
+    48.9,
+    68.0
+   ]
+  },
+  {
+   "subgroup": "BMI 25-30",
+   "n": 2310,
+   "women_pct": 73.9,
+   "men_pct": 61.9,
+   "diff_pp": 12.0,
+   "diff_ci": [
+    1.2,
+    22.3
+   ],
+   "women_ci": [
+    67.6,
+    80.3
+   ],
+   "men_ci": [
+    53.7,
+    68.7
+   ]
+  },
+  {
+   "subgroup": "BMI>=30",
+   "n": 1775,
+   "women_pct": 47.9,
+   "men_pct": 32.9,
+   "diff_pp": 15.0,
+   "diff_ci": [
+    5.3,
+    24.3
+   ],
+   "women_ci": [
+    41.3,
+    54.1
+   ],
+   "men_ci": [
+    24.7,
+    41.2
+   ]
+  }
+ ],
+ "by_age": [
+  {
+   "subgroup": "40-54",
+   "n": 2877,
+   "women_pct": 55.9,
+   "men_pct": 37.2,
+   "diff_pp": 18.7,
+   "diff_ci": [
+    5.5,
+    30.9
+   ],
+   "women_ci": [
+    48.2,
+    62.2
+   ],
+   "men_ci": [
+    27.2,
+    46.4
+   ]
+  },
+  {
+   "subgroup": "55-64",
+   "n": 1637,
+   "women_pct": 63.6,
+   "men_pct": 57.7,
+   "diff_pp": 6.0,
+   "diff_ci": [
+    -3.4,
+    15.0
+   ],
+   "women_ci": [
+    55.9,
+    71.2
+   ],
+   "men_ci": [
+    51.0,
+    63.3
+   ]
+  },
+  {
+   "subgroup": "65-74",
+   "n": 1583,
+   "women_pct": 78.8,
+   "men_pct": 53.4,
+   "diff_pp": 25.4,
+   "diff_ci": [
+    17.1,
+    33.6
+   ],
+   "women_ci": [
+    74.8,
+    83.0
+   ],
+   "men_ci": [
+    46.2,
+    61.4
+   ]
+  }
+ ],
+ "among_2hpg_positive": [
+  {
+   "sex": "men",
+   "n": 371,
+   "mean_fpg": 123.6,
+   "mean_a1c": 6.2,
+   "mean_2hpg": 254.6,
+   "mean_bmi": 28.4,
+   "mean_age": 59.3
+  },
+  {
+   "sex": "women",
+   "n": 420,
+   "mean_fpg": 117.5,
+   "mean_a1c": 6.11,
+   "mean_2hpg": 257.7,
+   "mean_bmi": 28.6,
+   "mean_age": 60.8
+  }
+ ],
+ "definition_sensitivity": [
+  {
+   "definition": "FPG only",
+   "women": 72.7,
+   "men": 59.8,
+   "diff_pp": 12.9
+  },
+  {
+   "definition": "HbA1c only",
+   "women": 71.4,
+   "men": 57.6,
+   "diff_pp": 13.8
+  }
+ ],
+ "mortality": [
+  {
+   "label": "all",
+   "n": 5657,
+   "events": 703,
+   "hr": 1.173,
+   "lo": 0.918,
+   "hi": 1.5,
+   "n_hidden": 502,
+   "events_hidden": 92
+  },
+  {
+   "label": "women",
+   "n": 2918,
+   "events": 271,
+   "hr": 1.217,
+   "lo": 0.849,
+   "hi": 1.745,
+   "n_hidden": 293,
+   "events_hidden": 47
+  },
+  {
+   "label": "men",
+   "n": 2739,
+   "events": 432,
+   "hr": 1.308,
+   "lo": 0.934,
+   "hi": 1.831,
+   "n_hidden": 209,
+   "events_hidden": 45
+  },
+  {
+   "label": "BMI<25",
+   "n": 1949,
+   "events": 296,
+   "hr": 1.011,
+   "lo": 0.655,
+   "hi": 1.56,
+   "n_hidden": 149,
+   "events_hidden": 34
+  },
+  {
+   "label": "women & BMI<25",
+   "n": 1020,
+   "events": 98,
+   "hr": 1.113,
+   "lo": 0.6,
+   "hi": 2.065,
+   "n_hidden": 90,
+   "events_hidden": 15
+  }
+ ],
+ "main_40_74": {
+  "n": 5871,
+  "n_dysglycaemia": 654,
+  "invisible_share_pct": 35.5,
+  "women_pct": 46.1,
+  "men_pct": 26.1,
+  "diff_pp": 19.9,
+  "diff_ci": [
+   13.7,
+   26.2
+  ],
+  "lean_women_pct": 78.5,
+  "lean_women_ci": [
+   63.1,
+   92.2
+  ],
+  "lean_men_pct": 23.7,
+  "lean_men_ci": [
+   15.4,
+   34.0
+  ]
+ }
+}

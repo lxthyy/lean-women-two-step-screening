@@ -1,0 +1,66 @@
+{
+ "ogtt_files": [
+  {
+   "suffix": "_D",
+   "bytes": 162560,
+   "has_WTSOG2YR": true,
+   "has_WTSAF2YR": false,
+   "n": 3352,
+   "sum_WTSOG2YR": 243600773.6
+  },
+  {
+   "suffix": "_E",
+   "bytes": 320640,
+   "has_WTSOG2YR": true,
+   "has_WTSAF2YR": false,
+   "n": 3315,
+   "sum_WTSOG2YR": 248580985.9
+  },
+  {
+   "suffix": "_F",
+   "bytes": 306080,
+   "has_WTSOG2YR": true,
+   "has_WTSAF2YR": false,
+   "n": 3163,
+   "sum_WTSOG2YR": 252229517.9
+  },
+  {
+   "suffix": "_G",
+   "bytes": 272640,
+   "has_WTSOG2YR": true,
+   "has_WTSAF2YR": false,
+   "n": 2815,
+   "sum_WTSOG2YR": 257845178.0
+  },
+  {
+   "suffix": "_H",
+   "bytes": 281680,
+   "has_WTSOG2YR": true,
+   "has_WTSAF2YR": false,
+   "n": 2909,
+   "sum_WTSOG2YR": 262715343.0
+  },
+  {
+   "suffix": "_I",
+   "bytes": 219200,
+   "has_WTSOG2YR": true,
+   "has_WTSAF2YR": false,
+   "n": 2713,
+   "sum_WTSOG2YR": 267915377.0
+  }
+ ],
+ "match": {
+  "n_matched": 10686,
+  "n_csv": 10686,
+  "max_abs_diff": 0.0,
+  "n_exact": 10686
+ },
+ "WTSOG2YR_/6": {
+  "total_M": 200.79,
+  "hidden_share": 39.38,
+  "lean_women_capture": 25.3,
+  "lean_men_capture": 70.4,
+  "women_fpg126_sens": 34.6,
+  "men_fpg126_sens": 54.2
+ }
+}

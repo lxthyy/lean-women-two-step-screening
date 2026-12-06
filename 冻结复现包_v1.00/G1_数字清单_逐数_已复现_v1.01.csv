@@ -1,0 +1,9 @@
+序号,数字,出现位置,类别,状态,来源文件,生成脚本,备注
+1,"队列 n = 10,686",正文,主结果,已复现,dc_numbers_v1.00.json,dc_numbers_v1.00.py,"逐字节一致；SHA-256 f53a5a39…；数据 ogtt_dataset_v1.00.csv（10,686×53，FD1EE5ED…）"
+2,"女性 / 男性 5,372 / 5,314",正文,主结果,已复现,dc_numbers_v1.00.json,dc_numbers_v1.00.py,"A_cohort.women_n / men_n"
+3,"糖代谢异常 985 (6.94%)",正文,主结果,已复现,dc_numbers_v1.00.json,dc_numbers_v1.00.py,A_cohort.dysglycaemia_n
+4,"隐匿 382",正文,主结果,已复现,dc_numbers_v1.00.json,dc_numbers_v1.00.py,A_cohort.hidden_n
+5,"10 年死亡 884",正文,主结果,已复现,dc_numbers_v1.00.json,dc_numbers_v1.00.py,A_cohort.deaths_10y
+6,"女性 capture 49.7% (46.5–52.9)",正文,主结果,已复现,dc_numbers_v1.00.json,dc_numbers_v1.00.py,B_capture.women
+7,"53.9 / 73.9",正文 Table 2 同年龄段,次级分析,已闭合,dc_numbers_v1.00.json,dc_numbers_v1.00.py,"= 100 − 46.1（女）/ 100 − 26.1（男）；H_nhanes3.main_40_74 存漏诊率，取补即检出率；差值 19.9pp，CI 13.7–26.2"
+8,"数据文件归位",复现,资产,—,ogtt_dataset_v1.00.csv,—,"已从 40_糖尿病双轴 复制入本包 数据\；三处归档副本哈希相同"

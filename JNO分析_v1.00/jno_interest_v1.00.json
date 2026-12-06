@@ -1,0 +1,334 @@
+{
+ "meta": {
+  "n": 10686,
+  "any_n": 985,
+  "occult_n": 382,
+  "bootstrap": 600,
+  "src": "C:\\Users\\lxddz\\Desktop\\科研稿件总库\\12_糖尿病_瘦型女性\\31_瘦型女性_eClin\\复现总包_v1.00\\冻结复现包_v1.00\\数据\\ogtt_dataset_v1.00.csv"
+ },
+ "A1_pathways": {
+  "age>=35 or BMI>=25": {
+   "tested_pct": 88.5,
+   "tested_millions": 159.13,
+   "extra_millions": 4.82,
+   "per_1000": 30.3,
+   "nns": 33.0,
+   "missed_pct": 0.6,
+   "nns_ci": [
+    30.7,
+    35.8
+   ]
+  },
+  "age 35-70 & BMI>=25": {
+   "tested_pct": 44.4,
+   "tested_millions": 79.86,
+   "extra_millions": 2.23,
+   "per_1000": 27.9,
+   "nns": 35.8,
+   "missed_pct": 21.4,
+   "nns_ci": [
+    31.7,
+    40.9
+   ]
+  },
+  "age 40-74": {
+   "tested_pct": 55.4,
+   "tested_millions": 99.69,
+   "extra_millions": 3.02,
+   "per_1000": 30.3,
+   "nns": 33.0,
+   "missed_pct": 15.0,
+   "nns_ci": [
+    30.2,
+    36.5
+   ]
+  },
+  "age>=45 or BMI>=25": {
+   "tested_pct": 82.8,
+   "tested_millions": 148.94,
+   "extra_millions": 4.66,
+   "per_1000": 31.3,
+   "nns": 32.0,
+   "missed_pct": 1.9,
+   "nns_ci": [
+    29.4,
+    34.6
+   ]
+  },
+  "age>=45": {
+   "tested_pct": 51.7,
+   "tested_millions": 93.04,
+   "extra_millions": 4.04,
+   "per_1000": 43.4,
+   "nns": 23.0,
+   "missed_pct": 6.8,
+   "nns_ci": [
+    21.1,
+    25.5
+   ]
+  },
+  "BMI>=30": {
+   "tested_pct": 33.8,
+   "tested_millions": 60.75,
+   "extra_millions": 1.84,
+   "per_1000": 30.3,
+   "nns": 33.0,
+   "missed_pct": 24.5,
+   "nns_ci": [
+    29.2,
+    37.8
+   ]
+  },
+  "universal": {
+   "tested_pct": 100.0,
+   "tested_millions": 179.85,
+   "extra_millions": 4.9,
+   "per_1000": 27.2,
+   "nns": 36.7,
+   "missed_pct": 0.0,
+   "nns_ci": [
+    34.0,
+    39.8
+   ]
+  }
+ },
+ "A2_strata_capture": [
+  {
+   "sex": "women",
+   "bmi": "BMI<25",
+   "age": "20-44",
+   "n": 907,
+   "cases": 12,
+   "capture": 24.9
+  },
+  {
+   "sex": "women",
+   "bmi": "BMI<25",
+   "age": "45-64",
+   "n": 497,
+   "cases": 17,
+   "capture": 19.6
+  },
+  {
+   "sex": "women",
+   "bmi": "BMI<25",
+   "age": "65+",
+   "n": 355,
+   "cases": 48,
+   "capture": 27.5
+  },
+  {
+   "sex": "women",
+   "bmi": "BMI 25-30",
+   "age": "45-64",
+   "n": 564,
+   "cases": 48,
+   "capture": 46.8
+  },
+  {
+   "sex": "women",
+   "bmi": "BMI 25-30",
+   "age": "65+",
+   "n": 386,
+   "cases": 69,
+   "capture": 30.7
+  },
+  {
+   "sex": "women",
+   "bmi": "BMI>=30",
+   "age": "20-44",
+   "n": 876,
+   "cases": 53,
+   "capture": 55.1
+  },
+  {
+   "sex": "women",
+   "bmi": "BMI>=30",
+   "age": "45-64",
+   "n": 775,
+   "cases": 97,
+   "capture": 69.4
+  },
+  {
+   "sex": "women",
+   "bmi": "BMI>=30",
+   "age": "65+",
+   "n": 357,
+   "cases": 89,
+   "capture": 62.9
+  },
+  {
+   "sex": "men",
+   "bmi": "BMI<25",
+   "age": "20-44",
+   "n": 760,
+   "cases": 16,
+   "capture": 65.8
+  },
+  {
+   "sex": "men",
+   "bmi": "BMI<25",
+   "age": "45-64",
+   "n": 462,
+   "cases": 35,
+   "capture": 88.4
+  },
+  {
+   "sex": "men",
+   "bmi": "BMI<25",
+   "age": "65+",
+   "n": 332,
+   "cases": 46,
+   "capture": 58.1
+  },
+  {
+   "sex": "men",
+   "bmi": "BMI 25-30",
+   "age": "20-44",
+   "n": 897,
+   "cases": 22,
+   "capture": 70.1
+  },
+  {
+   "sex": "men",
+   "bmi": "BMI 25-30",
+   "age": "45-64",
+   "n": 714,
+   "cases": 68,
+   "capture": 65.4
+  },
+  {
+   "sex": "men",
+   "bmi": "BMI 25-30",
+   "age": "65+",
+   "n": 470,
+   "cases": 104,
+   "capture": 49.4
+  },
+  {
+   "sex": "men",
+   "bmi": "BMI>=30",
+   "age": "20-44",
+   "n": 766,
+   "cases": 49,
+   "capture": 79.2
+  },
+  {
+   "sex": "men",
+   "bmi": "BMI>=30",
+   "age": "45-64",
+   "n": 568,
+   "cases": 102,
+   "capture": 88.9
+  },
+  {
+   "sex": "men",
+   "bmi": "BMI>=30",
+   "age": "65+",
+   "n": 304,
+   "cases": 83,
+   "capture": 61.9
+  }
+ ],
+ "B1_interaction": {
+  "capture_lean_women": 24.9,
+  "capture_lean_men": 70.7,
+  "capture_nonlean_women": 54.9,
+  "capture_nonlean_men": 71.2,
+  "rd_interaction_pp": -29.5,
+  "rd_interaction_ci_pp": [
+   -40.0,
+   -20.0
+  ],
+  "multiplicative": {
+   "interaction_rr": 0.28,
+   "p": 0.0
+  }
+ },
+ "treatment_indication_occult": {
+  "n": 382,
+  "millions": 4.9,
+  "any_drug_pct": 50.8,
+  "htn_pct": 44.9,
+  "ckd_pct": 32.1,
+  "any_indication_pct": 75.8
+ },
+ "treatment_by_sex_bmi": [
+  {
+   "sex": "women",
+   "bmi": "BMI<25",
+   "n": 53,
+   "millions": 0.78,
+   "any_drug_pct": 55.1,
+   "any_indication_pct": 80.1
+  },
+  {
+   "sex": "women",
+   "bmi": "BMI>=25",
+   "n": 161,
+   "millions": 2.26,
+   "any_drug_pct": 49.6,
+   "any_indication_pct": 72.5
+  },
+  {
+   "sex": "men",
+   "bmi": "BMI<25",
+   "n": 33,
+   "millions": 0.28,
+   "any_drug_pct": 40.5,
+   "any_indication_pct": 71.7
+  },
+  {
+   "sex": "men",
+   "bmi": "BMI>=25",
+   "n": 135,
+   "millions": 1.58,
+   "any_drug_pct": 52.4,
+   "any_indication_pct": 79.1
+  }
+ ],
+ "race_capture": [
+  {
+   "race": "Mexican American",
+   "sex": "women",
+   "n": 852,
+   "cases": 76,
+   "capture": 52.6
+  },
+  {
+   "race": "Mexican American",
+   "sex": "men",
+   "n": 852,
+   "cases": 101,
+   "capture": 78.4
+  },
+  {
+   "race": "NH White",
+   "sex": "women",
+   "n": 2424,
+   "cases": 208,
+   "capture": 44.6
+  },
+  {
+   "race": "NH White",
+   "sex": "men",
+   "n": 2473,
+   "cases": 250,
+   "capture": 68.4
+  },
+  {
+   "race": "NH Black",
+   "sex": "women",
+   "n": 1005,
+   "cases": 82,
+   "capture": 71.7
+  },
+  {
+   "race": "NH Black",
+   "sex": "men",
+   "n": 933,
+   "cases": 77,
+   "capture": 78.5
+  }
+ ]
+}

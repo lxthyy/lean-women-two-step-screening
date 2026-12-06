@@ -1,0 +1,13 @@
+# 冻结数据清单 · 权威 v1.01 · 2026-12-05
+
+## scope
+- 本清单只覆盖冻结数据与冻结结果，不含稿件与图件。
+
+## files
+FD1EE5EDAB6CE66F1BF30DF18A37604D606E2172AB68C67F00A8CFE0A07DA067  ogtt_dataset_v1.00.csv  3200918
+F53A5A397C060F913415952700FDF9000F112FD2731A7D7D4C124F502C0F2F43  dc_numbers_v1.00.json  23621
+
+## 唯一权威路径
+- 数据：`冻结复现包_v1.00\数据\ogtt_dataset_v1.00.csv`
+- 结果：`冻结复现包_v1.00\输出\dc_numbers_v1.00.json`
+- 生成脚本：`冻结复现包_v1.00\脚本\dc_numbers_v1.00_relpath.py`

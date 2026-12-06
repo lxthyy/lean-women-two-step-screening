@@ -1,0 +1,6 @@
+pandas
+numpy
+statsmodels
+lifelines
+# figures only (make_figures_v1.02.py)
+matplotlib

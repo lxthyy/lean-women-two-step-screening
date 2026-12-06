@@ -1,0 +1,719 @@
+{
+ "meta": {
+  "n": 10686,
+  "any_n": 985
+ },
+ "strata": [
+  {
+   "sex": "women",
+   "age": "20-34",
+   "bmi": "BMI<25",
+   "n": 578,
+   "pop_m": 10.65,
+   "occult_n": 2,
+   "occult_m": 0.03,
+   "per_1000": 2.4,
+   "nnt": 420.2
+  },
+  {
+   "sex": "women",
+   "age": "20-34",
+   "bmi": "BMI 25-29.9",
+   "n": 349,
+   "pop_m": 5.85,
+   "occult_n": 1,
+   "occult_m": 0.01,
+   "per_1000": 1.2,
+   "nnt": 846.8
+  },
+  {
+   "sex": "women",
+   "age": "20-34",
+   "bmi": "BMI>=30",
+   "n": 486,
+   "pop_m": 7.99,
+   "occult_n": 8,
+   "occult_m": 0.14,
+   "per_1000": 17.2,
+   "nnt": 58.2
+  },
+  {
+   "sex": "women",
+   "age": "35-44",
+   "bmi": "BMI<25",
+   "n": 329,
+   "pop_m": 6.16,
+   "occult_n": 6,
+   "occult_m": 0.11,
+   "per_1000": 17.8,
+   "nnt": 56.2
+  },
+  {
+   "sex": "women",
+   "age": "35-44",
+   "bmi": "BMI 25-29.9",
+   "n": 268,
+   "pop_m": 4.57,
+   "occult_n": 3,
+   "occult_m": 0.04,
+   "per_1000": 8.9,
+   "nnt": 112.5
+  },
+  {
+   "sex": "women",
+   "age": "35-44",
+   "bmi": "BMI>=30",
+   "n": 390,
+   "pop_m": 6.41,
+   "occult_n": 11,
+   "occult_m": 0.19,
+   "per_1000": 30.1,
+   "nnt": 33.2
+  },
+  {
+   "sex": "women",
+   "age": "45-54",
+   "bmi": "BMI<25",
+   "n": 273,
+   "pop_m": 6.19,
+   "occult_n": 7,
+   "occult_m": 0.14,
+   "per_1000": 23.0,
+   "nnt": 43.5
+  },
+  {
+   "sex": "women",
+   "age": "45-54",
+   "bmi": "BMI 25-29.9",
+   "n": 296,
+   "pop_m": 5.57,
+   "occult_n": 11,
+   "occult_m": 0.13,
+   "per_1000": 24.1,
+   "nnt": 41.5
+  },
+  {
+   "sex": "women",
+   "age": "45-54",
+   "bmi": "BMI>=30",
+   "n": 428,
+   "pop_m": 6.88,
+   "occult_n": 13,
+   "occult_m": 0.2,
+   "per_1000": 28.6,
+   "nnt": 34.9
+  },
+  {
+   "sex": "women",
+   "age": "55-64",
+   "bmi": "BMI<25",
+   "n": 224,
+   "pop_m": 4.2,
+   "occult_n": 7,
+   "occult_m": 0.09,
+   "per_1000": 21.5,
+   "nnt": 46.6
+  },
+  {
+   "sex": "women",
+   "age": "55-64",
+   "bmi": "BMI 25-29.9",
+   "n": 268,
+   "pop_m": 4.47,
+   "occult_n": 17,
+   "occult_m": 0.22,
+   "per_1000": 50.1,
+   "nnt": 20.0
+  },
+  {
+   "sex": "women",
+   "age": "55-64",
+   "bmi": "BMI>=30",
+   "n": 347,
+   "pop_m": 5.8,
+   "occult_n": 14,
+   "occult_m": 0.2,
+   "per_1000": 33.9,
+   "nnt": 29.5
+  },
+  {
+   "sex": "women",
+   "age": "65-70",
+   "bmi": "BMI<25",
+   "n": 118,
+   "pop_m": 1.98,
+   "occult_n": 4,
+   "occult_m": 0.07,
+   "per_1000": 33.6,
+   "nnt": 29.8
+  },
+  {
+   "sex": "women",
+   "age": "65-70",
+   "bmi": "BMI 25-29.9",
+   "n": 130,
+   "pop_m": 2.15,
+   "occult_n": 11,
+   "occult_m": 0.17,
+   "per_1000": 79.5,
+   "nnt": 12.6
+  },
+  {
+   "sex": "women",
+   "age": "65-70",
+   "bmi": "BMI>=30",
+   "n": 156,
+   "pop_m": 2.29,
+   "occult_n": 10,
+   "occult_m": 0.13,
+   "per_1000": 56.7,
+   "nnt": 17.6
+  },
+  {
+   "sex": "women",
+   "age": "71+",
+   "bmi": "BMI<25",
+   "n": 237,
+   "pop_m": 3.29,
+   "occult_n": 27,
+   "occult_m": 0.35,
+   "per_1000": 104.9,
+   "nnt": 9.5
+  },
+  {
+   "sex": "women",
+   "age": "71+",
+   "bmi": "BMI 25-29.9",
+   "n": 256,
+   "pop_m": 3.5,
+   "occult_n": 34,
+   "occult_m": 0.44,
+   "per_1000": 124.9,
+   "nnt": 8.0
+  },
+  {
+   "sex": "women",
+   "age": "71+",
+   "bmi": "BMI>=30",
+   "n": 201,
+   "pop_m": 2.65,
+   "occult_n": 23,
+   "occult_m": 0.33,
+   "per_1000": 125.9,
+   "nnt": 7.9
+  },
+  {
+   "sex": "men",
+   "age": "20-34",
+   "bmi": "BMI<25",
+   "n": 534,
+   "pop_m": 9.92,
+   "occult_n": 3,
+   "occult_m": 0.05,
+   "per_1000": 5.3,
+   "nnt": 189.0
+  },
+  {
+   "sex": "men",
+   "age": "20-34",
+   "bmi": "BMI 25-29.9",
+   "n": 505,
+   "pop_m": 9.27,
+   "occult_n": 1,
+   "occult_m": 0.02,
+   "per_1000": 1.6,
+   "nnt": 617.0
+  },
+  {
+   "sex": "men",
+   "age": "20-34",
+   "bmi": "BMI>=30",
+   "n": 406,
+   "pop_m": 7.88,
+   "occult_n": 3,
+   "occult_m": 0.03,
+   "per_1000": 3.8,
+   "nnt": 261.4
+  },
+  {
+   "sex": "men",
+   "age": "35-44",
+   "bmi": "BMI<25",
+   "n": 226,
+   "pop_m": 3.85,
+   "occult_n": 3,
+   "occult_m": 0.02,
+   "per_1000": 5.9,
+   "nnt": 169.5
+  },
+  {
+   "sex": "men",
+   "age": "35-44",
+   "bmi": "BMI 25-29.9",
+   "n": 392,
+   "pop_m": 7.4,
+   "occult_n": 5,
+   "occult_m": 0.07,
+   "per_1000": 8.9,
+   "nnt": 112.6
+  },
+  {
+   "sex": "men",
+   "age": "35-44",
+   "bmi": "BMI>=30",
+   "n": 359,
+   "pop_m": 6.5,
+   "occult_n": 5,
+   "occult_m": 0.13,
+   "per_1000": 20.1,
+   "nnt": 49.8
+  },
+  {
+   "sex": "men",
+   "age": "45-54",
+   "bmi": "BMI<25",
+   "n": 230,
+   "pop_m": 3.73,
+   "occult_n": 2,
+   "occult_m": 0.01,
+   "per_1000": 2.3,
+   "nnt": 429.8
+  },
+  {
+   "sex": "men",
+   "age": "45-54",
+   "bmi": "BMI 25-29.9",
+   "n": 397,
+   "pop_m": 7.89,
+   "occult_n": 8,
+   "occult_m": 0.23,
+   "per_1000": 29.3,
+   "nnt": 34.1
+  },
+  {
+   "sex": "men",
+   "age": "45-54",
+   "bmi": "BMI>=30",
+   "n": 293,
+   "pop_m": 6.14,
+   "occult_n": 5,
+   "occult_m": 0.05,
+   "per_1000": 8.6,
+   "nnt": 116.1
+  },
+  {
+   "sex": "men",
+   "age": "55-64",
+   "bmi": "BMI<25",
+   "n": 232,
+   "pop_m": 3.86,
+   "occult_n": 5,
+   "occult_m": 0.03,
+   "per_1000": 8.0,
+   "nnt": 125.6
+  },
+  {
+   "sex": "men",
+   "age": "55-64",
+   "bmi": "BMI 25-29.9",
+   "n": 317,
+   "pop_m": 4.91,
+   "occult_n": 12,
+   "occult_m": 0.1,
+   "per_1000": 20.4,
+   "nnt": 49.1
+  },
+  {
+   "sex": "men",
+   "age": "55-64",
+   "bmi": "BMI>=30",
+   "n": 275,
+   "pop_m": 4.66,
+   "occult_n": 13,
+   "occult_m": 0.13,
+   "per_1000": 27.5,
+   "nnt": 36.4
+  },
+  {
+   "sex": "men",
+   "age": "65-70",
+   "bmi": "BMI<25",
+   "n": 100,
+   "pop_m": 1.29,
+   "occult_n": 3,
+   "occult_m": 0.02,
+   "per_1000": 14.9,
+   "nnt": 66.9
+  },
+  {
+   "sex": "men",
+   "age": "65-70",
+   "bmi": "BMI 25-29.9",
+   "n": 182,
+   "pop_m": 2.46,
+   "occult_n": 15,
+   "occult_m": 0.15,
+   "per_1000": 60.5,
+   "nnt": 16.5
+  },
+  {
+   "sex": "men",
+   "age": "65-70",
+   "bmi": "BMI>=30",
+   "n": 125,
+   "pop_m": 1.74,
+   "occult_n": 9,
+   "occult_m": 0.09,
+   "per_1000": 49.0,
+   "nnt": 20.4
+  },
+  {
+   "sex": "men",
+   "age": "71+",
+   "bmi": "BMI<25",
+   "n": 232,
+   "pop_m": 2.19,
+   "occult_n": 17,
+   "occult_m": 0.14,
+   "per_1000": 65.4,
+   "nnt": 15.3
+  },
+  {
+   "sex": "men",
+   "age": "71+",
+   "bmi": "BMI 25-29.9",
+   "n": 288,
+   "pop_m": 2.75,
+   "occult_n": 35,
+   "occult_m": 0.35,
+   "per_1000": 126.1,
+   "nnt": 7.9
+  },
+  {
+   "sex": "men",
+   "age": "71+",
+   "bmi": "BMI>=30",
+   "n": 179,
+   "pop_m": 1.79,
+   "occult_n": 21,
+   "occult_m": 0.23,
+   "per_1000": 125.8,
+   "nnt": 8.0
+  }
+ ],
+ "threshold_curves": {
+  "fpg": {
+   "women": [
+    {
+     "thr": 90,
+     "capture": 98.4
+    },
+    {
+     "thr": 92,
+     "capture": 97.2
+    },
+    {
+     "thr": 94,
+     "capture": 95.1
+    },
+    {
+     "thr": 96,
+     "capture": 94.2
+    },
+    {
+     "thr": 98,
+     "capture": 90.4
+    },
+    {
+     "thr": 100,
+     "capture": 89.0
+    },
+    {
+     "thr": 102,
+     "capture": 85.2
+    },
+    {
+     "thr": 104,
+     "capture": 83.9
+    },
+    {
+     "thr": 106,
+     "capture": 79.7
+    },
+    {
+     "thr": 108,
+     "capture": 76.6
+    },
+    {
+     "thr": 110,
+     "capture": 73.0
+    },
+    {
+     "thr": 112,
+     "capture": 68.1
+    },
+    {
+     "thr": 114,
+     "capture": 65.3
+    },
+    {
+     "thr": 116,
+     "capture": 60.5
+    },
+    {
+     "thr": 118,
+     "capture": 57.0
+    },
+    {
+     "thr": 120,
+     "capture": 52.5
+    },
+    {
+     "thr": 122,
+     "capture": 48.2
+    },
+    {
+     "thr": 124,
+     "capture": 43.9
+    },
+    {
+     "thr": 126,
+     "capture": 41.2
+    }
+   ],
+   "men": [
+    {
+     "thr": 90,
+     "capture": 99.0
+    },
+    {
+     "thr": 92,
+     "capture": 99.0
+    },
+    {
+     "thr": 94,
+     "capture": 98.6
+    },
+    {
+     "thr": 96,
+     "capture": 97.6
+    },
+    {
+     "thr": 98,
+     "capture": 97.0
+    },
+    {
+     "thr": 100,
+     "capture": 96.9
+    },
+    {
+     "thr": 102,
+     "capture": 95.0
+    },
+    {
+     "thr": 104,
+     "capture": 93.4
+    },
+    {
+     "thr": 106,
+     "capture": 90.8
+    },
+    {
+     "thr": 108,
+     "capture": 88.8
+    },
+    {
+     "thr": 110,
+     "capture": 86.8
+    },
+    {
+     "thr": 112,
+     "capture": 85.7
+    },
+    {
+     "thr": 114,
+     "capture": 81.5
+    },
+    {
+     "thr": 116,
+     "capture": 77.7
+    },
+    {
+     "thr": 118,
+     "capture": 73.7
+    },
+    {
+     "thr": 120,
+     "capture": 72.0
+    },
+    {
+     "thr": 122,
+     "capture": 68.0
+    },
+    {
+     "thr": 124,
+     "capture": 66.1
+    },
+    {
+     "thr": 126,
+     "capture": 63.9
+    }
+   ]
+  },
+  "a1c": {
+   "women": [
+    {
+     "thr": 5.0,
+     "capture": 97.6
+    },
+    {
+     "thr": 5.1,
+     "capture": 96.7
+    },
+    {
+     "thr": 5.2,
+     "capture": 95.2
+    },
+    {
+     "thr": 5.3,
+     "capture": 92.3
+    },
+    {
+     "thr": 5.4,
+     "capture": 90.3
+    },
+    {
+     "thr": 5.5,
+     "capture": 87.4
+    },
+    {
+     "thr": 5.6,
+     "capture": 82.1
+    },
+    {
+     "thr": 5.7,
+     "capture": 76.5
+    },
+    {
+     "thr": 5.8,
+     "capture": 67.0
+    },
+    {
+     "thr": 5.9,
+     "capture": 59.3
+    },
+    {
+     "thr": 6.0,
+     "capture": 53.2
+    },
+    {
+     "thr": 6.1,
+     "capture": 45.7
+    },
+    {
+     "thr": 6.2,
+     "capture": 40.7
+    },
+    {
+     "thr": 6.3,
+     "capture": 35.5
+    },
+    {
+     "thr": 6.4,
+     "capture": 29.8
+    },
+    {
+     "thr": 6.5,
+     "capture": 26.4
+    }
+   ],
+   "men": [
+    {
+     "thr": 5.0,
+     "capture": 97.3
+    },
+    {
+     "thr": 5.1,
+     "capture": 95.3
+    },
+    {
+     "thr": 5.2,
+     "capture": 93.4
+    },
+    {
+     "thr": 5.3,
+     "capture": 91.6
+    },
+    {
+     "thr": 5.4,
+     "capture": 86.6
+    },
+    {
+     "thr": 5.5,
+     "capture": 80.7
+    },
+    {
+     "thr": 5.6,
+     "capture": 75.8
+    },
+    {
+     "thr": 5.7,
+     "capture": 71.1
+    },
+    {
+     "thr": 5.8,
+     "capture": 65.3
+    },
+    {
+     "thr": 5.9,
+     "capture": 60.7
+    },
+    {
+     "thr": 6.0,
+     "capture": 54.5
+    },
+    {
+     "thr": 6.1,
+     "capture": 49.2
+    },
+    {
+     "thr": 6.2,
+     "capture": 45.3
+    },
+    {
+     "thr": 6.3,
+     "capture": 40.9
+    },
+    {
+     "thr": 6.4,
+     "capture": 33.9
+    },
+    {
+     "thr": 6.5,
+     "capture": 29.4
+    }
+   ]
+  }
+ },
+ "equal_capture": {
+  "men_fpg126_capture_pct": 63.9,
+  "women_fpg_thr_to_match": 114,
+  "women_fpg_capture_at_that_thr_pct": 65.3,
+  "men_a1c65_capture_pct": 29.4,
+  "women_a1c_thr_to_match": 6.4,
+  "women_a1c_capture_at_that_thr_pct": 29.8,
+  "men_combo_capture_pct": 71.1,
+  "women_combo_best": {
+   "fpg": 126,
+   "a1c": 5.8,
+   "capture_pct": 74.8,
+   "positive_pct": 18.2
+  },
+  "women_current_positive_pct": 3.3,
+  "men_current_positive_pct": 5.2,
+  "women_fpg126_positive_pct": 2.7,
+  "women_a1c65_positive_pct": 1.8,
+  "women_fpg_thr_positive_pct": 8.6,
+  "women_a1c_thr_positive_pct": 2.2
+ }
+}
