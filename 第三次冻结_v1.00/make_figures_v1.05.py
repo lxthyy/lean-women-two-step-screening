@@ -1,5 +1,5 @@
 ﻿# -*- coding: utf-8 -*-
-r"""Publication figures v1.03 — all fonts >= 7 pt, taller canvases, no overlapping labels.
+r"""Publication figures v1.05 — all fonts >= 7 pt, taller canvases, no overlapping labels.
 
 v1.01 fixes:
   Fig1  NNS moved to a column outside the axes (was colliding with % labels)
@@ -118,56 +118,54 @@ save(fig, "Figure1_eligibility_rules")
 
 # ============================ Figure 2 ============================
 order = ["age35", "bmi25", "age35_and_bmi25", "age35_or_bmi25"]
-LAB2 = {"age35": "Age ≥35", "bmi25": "BMI ≥25",
-        "age35_and_bmi25": "Age ≥35\nand BMI ≥25", "age35_or_bmi25": "Age ≥35\nor BMI ≥25"}
+LAB2 = {"age35": "Age \u226535", "bmi25": "BMI \u226525",
+        "age35_and_bmi25": "Both", "age35_or_bmi25": "Either"}
 
-fig = plt.figure(figsize=(7.0, 3.55))
-gs = fig.add_gridspec(1, 2, width_ratios=[1.6, 1.0], wspace=0.34)
+fig = plt.figure(figsize=(7.0, 3.7))
+gs = fig.add_gridspec(1, 2, width_ratios=[1.5, 1.0], wspace=0.46,
+                      left=0.13, right=0.96, top=0.88, bottom=0.28)
 
-# --- A: stacked decomposition ---
+# --- A: stacked decomposition, no per-bar labels ---
 ax = fig.add_subplot(gs[0, 0])
-xpos, labels = [], []
+xt, xl = [], []
 x = 0
 for k in order:
     for sex, col, off in [("women", WOMEN, -0.19), ("men", MEN, 0.19)]:
-        g = dec[k][sex]["gate_leak"]; d = dec[k][sex]["detection_leak"]; t = dec[k][sex]["total"]
+        g = dec[k][sex]["gate_leak"]
+        d = dec[k][sex]["detection_leak"]
         ax.bar(x + off, g, width=0.34, color="none", edgecolor=col, linewidth=1.0, hatch="////")
         ax.bar(x + off, d, width=0.34, bottom=g, color=col, edgecolor="white", linewidth=0.6)
-        ax.text(x + off, t + 1.0, f"{t:.1f}", ha="center", fontsize=7, color=col)
-    xpos.append(x); labels.append(LAB2[k]); x += 1
-ax.set_xticks(xpos); ax.set_xticklabels(labels, fontsize=7)
-ax.set_ylim(0, 78)
-ax.set_ylabel("Any-step miss among cases (%)")
+    xt.append(x); xl.append(LAB2[k]); x += 1
+ax.set_xticks(xt); ax.set_xticklabels(xl)
+ax.set_ylim(0, 62)
+ax.set_ylabel("Any-step miss (%)", labelpad=10)
+ax.tick_params(axis="both", pad=6)
 clean(ax)
-ax.legend(handles=[Patch(facecolor=WOMEN, label="Women — detection"),
-                   Patch(facecolor="none", edgecolor=WOMEN, hatch="////", label="Women — eligibility"),
-                   Patch(facecolor=MEN, label="Men — detection"),
-                   Patch(facecolor="none", edgecolor=MEN, hatch="////", label="Men — eligibility")],
-          fontsize=7, loc="upper left", ncol=2, handlelength=1.2, columnspacing=0.9,
-          borderaxespad=0.2)
-panel(ax, "A", x=-0.13)
+panel(ax, "A", x=-0.15)
 
-# --- B: reduction chart (avoids the 4-fold scale clash) ---
-ax = fig.add_subplot(gs[0, 1])
-metrics = [("any-step miss", "OR"), ("dual miss", "AND")]
-labels_b = []
-yy = np.arange(len(metrics))
-for i, (name, metric) in enumerate(metrics):
+# --- B: reduction after the rule swap ---
+ax2 = fig.add_subplot(gs[0, 1])
+for i, metric in enumerate(("OR", "AND")):
     for sex, col, off in [("women", WOMEN, 0.17), ("men", MEN, -0.17)]:
         a = ji["bmi25"][metric][sex]
         b = ji["age35"][metric][sex]
-        red = a - b
-        ax.barh(i + off, red, height=0.30, color=col, edgecolor="none")
-        ax.text(red + 0.25, i + off, f"{a:.1f}→{b:.1f}", va="center", fontsize=7, color=col)
-    labels_b.append(name)
-ax.set_yticks(yy); ax.set_yticklabels(["Any-step\nmiss", "Dual\nmiss"], fontsize=7)
-ax.set_ylim(-0.55, 1.55); ax.invert_yaxis()
-ax.set_xlim(0, 19)
-ax.set_xlabel("Reduction in under-detection (pp)", fontsize=7.5)
-clean(ax)
-ax.legend(handles=[Patch(facecolor=WOMEN, label="Women"), Patch(facecolor=MEN, label="Men")],
-          fontsize=7, loc="upper right", handlelength=1.2, borderaxespad=0.2)
-panel(ax, "B", x=-0.22)
+        ax2.barh(i + off, a - b, height=0.30, color=col, edgecolor="none")
+        ax2.text(a - b + 0.35, i + off, f"{a - b:.1f}", va="center", ha="left", fontsize=8)
+ax2.set_yticks([0, 1])
+ax2.set_yticklabels(["Any-step", "Dual"])
+ax2.tick_params(axis="both", pad=6)
+ax2.set_ylim(-0.55, 1.55)
+ax2.set_xlim(0, 14)
+ax2.set_xlabel("Reduction (pp)", labelpad=10)
+clean(ax2)
+panel(ax2, "B", x=-0.30)
+
+handles = [Patch(facecolor=WOMEN, label="Women \u2014 detection"),
+           Patch(facecolor="none", edgecolor=WOMEN, hatch="////", label="Women \u2014 eligibility"),
+           Patch(facecolor=MEN, label="Men \u2014 detection"),
+           Patch(facecolor="none", edgecolor=MEN, hatch="////", label="Men \u2014 eligibility")]
+fig.legend(handles=handles, loc="lower center", ncol=4, frameon=False, fontsize=8,
+           handlelength=1.4, columnspacing=1.6, bbox_to_anchor=(0.5, 0.0))
 save(fig, "Figure2_detection_not_eligibility")
 
 # ============================ Figure 3 ============================
