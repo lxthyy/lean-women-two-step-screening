@@ -115,4 +115,4 @@ Three frozen result files — `six_rules_v1.00.json`, `decomposition_v1.00.json`
 
 ## Contact
 
-Xin Li, MD, Department of Clinical Laboratory, Taihe Hospital (Affiliated Hospital of Hubei University of Medicine), Shiyan, Hubei, China. lixin@taihehospital.com
+Xin Li, MD, Department of Laboratory Medicine, Taihe Hospital, Hubei University of Medicine, Shiyan, Hubei, China. lixin@taihehospital.com
