@@ -1,4 +1,4 @@
-﻿# 复现总包 · 两步法糖尿病筛查（JNO 投稿）
+# 复现总包 · 两步法糖尿病筛查（JNO 投稿）
 
 > 目的：把第一次、第二次冻结数据与两套复现代码整理成一个**可移动、开箱即用**的目录。
 > 当前投稿口径以 **`第三次冻结_v1.00`** 为准（`WTSOG2YR/6`，200.79 M）；第一、二次为历史对照。
@@ -102,3 +102,17 @@ ng.choice 或层遍历未排序都会让区间端点偏移约 0.5 个百分点�
 - 第一、二次为**历史对照**，不要用于投稿数字。
 - 第三次清单：`第三次冻结_v1.00\00_第三次冻结清单_TR_v1.01.md`。
 - 五次盲算报告：`第三次冻结_v1.00\五次盲算_TR_v1.00.md`。
+## Cardiovascular Diabetology 投稿复现包（v1.17）
+
+`CD投稿包复现_v1.17/` 是投 Cardiovascular Diabetology 稿件《Missed by fasting glucose and HbA1c》的全部分析代码与派生数据，复现正文、表 1–2、图 1–2、Additional files 1–5 的每个数字。
+
+- `10_export_svy_input.py`：导出四套样本（`WTSOG2YR/6` 权重；2005–06 肌酐 CDC Deming 校正）
+- `11_svy_mortality.R`：表 2 全部 Cox 模型（design-based Taylor 方差）
+- `20/22_ckm_independent*.py`：CKM 分期两套独立实现
+- `新增分析/30–32`：TyG、RCS、Harrell C-index（bootstrap CI）
+- `作图/20–23`：图 1、图 2、图 S2、图形摘要
+- `数据/`、`输入/`：冻结数据（10 686 行）与四套导出样本
+- `results_svy_v1.01.json`、`results_new_analyses_v1.00.json`：全部模型输出
+- `数字溯源对照_v1.00.md`：稿件每个数字对应的脚本与结果字段
+
+运行顺序见 `CD投稿包复现_v1.17/README_CD复现.md`。

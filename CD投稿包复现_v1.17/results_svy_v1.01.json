@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "freeze": "第四次冻结 v1.01",
+  "date": "2026-12-09",
+  "change": "PIR 0.00-0.05 retained; education missing dropped",
+  "weight": "WTSOG2YR/6 (frozen `w` column is WTSAF2YR/6 — must recompute)",
+  "variance": "design-based Taylor (svycoxph, strata/PSU)",
+  "creatinine_calibration": "2005-2006 CDC Deming correction applied before eGFR (standard = -0.016 + 0.978*released); 2007 released values already calibrated"
+ },
+ "sample_chain": {
+  "cohort": 10686,
+  "minus_weight": 4,
+  "minus_followup": 7,
+  "minus_smoking_unknown": 10,
+  "minus_pir": 798,
+  "minus_education": 4,
+  "final": 9863
+ },
+ "table1": {
+  "none": [
+   9697,
+   679,
+   7.0,
+   4.9,
+   6.5
+  ],
+  "visible": [
+   603,
+   109,
+   18.1,
+   16.9,
+   22.7
+  ],
+  "occult": [
+   382,
+   96,
+   25.1,
+   22.6,
+   27.3
+  ]
+ },
+ "cox": {
+  "age_sex": {
+   "n": 10675,
+   "events": 884,
+   "occult": [
+    1.644,
+    1.258,
+    2.15
+   ],
+   "visible": [
+    1.694,
+    1.321,
+    2.173
+   ]
+  },
+  "main": {
+   "n": 9863,
+   "events": 816,
+   "occult": [
+    1.592,
+    1.179,
+    2.15
+   ],
+   "visible": [
+    1.497,
+    1.158,
+    1.934
+   ]
+  },
+  "plus_bmi_sbp": {
+   "n": 9607,
+   "events": 777,
+   "occult": [
+    1.552,
+    1.133,
+    2.125
+   ],
+   "visible": [
+    1.486,
+    1.114,
+    1.981
+   ]
+  },
+  "plus_kidney": {
+   "n": 9519,
+   "events": 756,
+   "occult": [
+    1.374,
+    1.028,
+    1.835
+   ],
+   "visible": [
+    1.353,
+    1.006,
+    1.821
+   ]
+  },
+  "washout24": {
+   "n": 9711,
+   "events": 664,
+   "occult": [
+    1.659,
+    1.187,
+    2.32
+   ],
+   "visible": [
+    1.364,
+    1.032,
+    1.802
+   ]
+  },
+  "sens_pir_dropped": {
+   "n": 9752,
+   "events": 810,
+   "occult": [
+    1.533,
+    1.159,
+    2.029
+   ],
+   "visible": [
+    1.504,
+    1.161,
+    1.949
+   ]
+  }
+ },
+ "disclosures": {
+  "pir_retained": "PIR 0.00-0.05 retained (n=112; 101 none, 8 visible, 3 occult; 2 occult deaths)",
+  "month_120": "Deaths at exactly 120 months (n=4, all none group) censored"
+ },
+ "ckm_independent_check": {
+  "stage_counts_occult": [
+   6,
+   35,
+   256,
+   13,
+   72
+  ],
+  "ge2_unweighted_pct": 89.3,
+  "ge2_weighted_pct": 87.1,
+  "none_ge2_weighted_pct": 54.5,
+  "ckm2_internal": {
+   "n": 738,
+   "events": 119,
+   "hr": 0.801,
+   "lo": 0.545,
+   "hi": 1.177,
+   "occult_n": 256,
+   "occult_deaths": 52,
+   "visible_n": 482,
+   "visible_deaths": 67
+  },
+  "implementations": [
+   "21_ckm_calibrated.py",
+   "22_ckm_independent_calibrated.py"
+  ]
+ }
+}

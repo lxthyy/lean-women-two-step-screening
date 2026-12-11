@@ -1,0 +1,37 @@
+{
+ "meta": {
+  "version": "1.00",
+  "date": "2026-12-11",
+  "note": "新增分析（TyG / RCS / C-index）的输出值，由 新增分析/ 下三个脚本在本机重跑得到；与稿件正文逐位一致。"
+ },
+ "tyg": {
+  "script": "新增分析/30_tyg.py",
+  "n_with_tyg": 10636,
+  "weighted_mean": {"none": 8.502, "occult": 8.872, "visible": 9.230},
+  "median": {"none": 8.486, "occult": 8.849, "visible": 9.188},
+  "proportion_ge_8_8_pct": {"none": 29.2, "occult": 53.8, "visible": 72.1},
+  "hr_per_unit": {"hr": 1.338, "lo": 1.183, "hi": 1.513}
+ },
+ "rcs": {
+  "script": "新增分析/31_rcs_export.R",
+  "reference": "140 mg/dL",
+  "grid_points": 53,
+  "hr": {
+   "200": {"hr": 1.21, "lo": 0.86, "hi": 1.72},
+   "280": {"hr": 1.35, "lo": 0.89, "hi": 2.05}
+  },
+  "note": "调整协变量与主模型一致；用于 Additional file 5"
+ },
+ "cindex": {
+  "script": "新增分析/32_cindex_bootstrap.R",
+  "full_model": {"c": 0.8735, "lo": 0.8639, "hi": 0.8836, "B": 200, "seed": 20261210},
+  "without_2hpg": {"c": 0.8726},
+  "with_2hpg": {"c": 0.8735},
+  "note": "Harrell C；bootstrap 置信区间；用于正文 Discussion 的预测性限定"
+ },
+ "verified_against": {
+  "manuscript": "0_Manuscript/Manuscript_CardiovascDiabetol_v1.00.docx",
+  "figure_2c": "1_Figures/Figure_2.pdf",
+  "additional_file_5": "2_Additional_files/Additional_file_5_Figure_S2_RCS.pdf"
+ }
+}

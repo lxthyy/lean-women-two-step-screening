@@ -1,4 +1,4 @@
-﻿# Reproducibility package — Who is missed in two-step diabetes screening?
+# Reproducibility package — Who is missed in two-step diabetes screening?
 
 This package reproduces the analyses of:
 
@@ -112,6 +112,24 @@ The package includes the NHANES modules needed for 10/12 steps. It does **not** 
 The manuscript figures are **not** included in this package (they are uploaded with the submission). `第三次冻结_v1.00/make_figures_v1.02.py` regenerates Figures 1–3 from the frozen JSON files listed below.
 
 Three frozen result files — `six_rules_v1.00.json`, `decomposition_v1.00.json` and `table1_descriptives_v1.00.json` — are verified by checksum on every run but are **not recomputed** by `run_all.py`. To rebuild them, run `第三次冻结_v1.00/six_rules_v1.00.py` and `第三次冻结_v1.00/decomposition_and_table1_v1.00.py`; the regenerated files must then match the checksums above.
+
+
+## Cardiovascular Diabetology submission (v1.17)
+
+`CD投稿包复现_v1.17/` contains the analysis code that generates every number, table and figure in the submitted manuscript *"Missed by fasting glucose and HbA1c: high 10-year mortality and advanced cardiovascular-kidney-metabolic stage in a nationwide cohort"* (Cardiovascular Diabetology, 2026).
+
+| Path | Content |
+|---|---|
+| `10_export_svy_input.py` | Exports the four analysis samples with the OGTT subsample weight (`WTSOG2YR/6`) and the 2005–06 CDC Deming creatinine correction |
+| `11_svy_mortality.R` | All survey-weighted Cox models reported in Table 2 |
+| `20_ckm_independent.py`, `22_ckm_independent_calibrated.py` | Two independent implementations of AHA CKM staging |
+| `新增分析/30_tyg.py`, `31_rcs_export.R`, `32_cindex_bootstrap.R` | Triglyceride-glucose index, restricted cubic spline, Harrell C-index with bootstrap CI |
+| `作图/20–23` | Figure 1, Figure 2, Figure S2 and the graphical abstract |
+| `数据/`, `输入/` | Frozen analysis dataset (10 686 rows) and the exported sample files |
+| `results_svy_v1.01.json`, `results_new_analyses_v1.00.json` | All model outputs |
+| `数字溯源对照_v1.00.md` | Every number in the manuscript mapped to the script and result field that produces it |
+
+Run order and key definitions are in `CD投稿包复现_v1.17/README_CD复现.md`.
 
 ## Contact
 
