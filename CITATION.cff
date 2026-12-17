@@ -13,7 +13,8 @@ abstract: >-
   Frozen analytic dataset, analysis scripts, and derived results for a cross-sectional
   analysis of NHANES 2005-2016 of undiagnosed diabetes invisible to fasting glucose and
   HbA1c, its cardiovascular-kidney-metabolic stage, and 10-year mortality.
-  run_all.py --fast reproduces the frozen results and verifies their SHA-256 checksums.
+  Reproducibility_复现_v1.02/run_all.py reproduces the reported numbers and the submitted
+  figure PNGs in 13 verified steps and checks their SHA-256 checksums.
 keywords:
   - undiagnosed diabetes
   - screening

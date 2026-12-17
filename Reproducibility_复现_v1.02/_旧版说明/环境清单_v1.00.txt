@@ -1,0 +1,7 @@
+Python 3.13
+  pandas, numpy, pyreadstat, lifelines, matplotlib, python-docx, pypdf
+
+R 4.6.0
+  survey, survival
+
+运行平台：Windows 11

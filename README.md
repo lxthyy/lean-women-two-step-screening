@@ -6,6 +6,18 @@ This package reproduces the analyses of:
 
 It contains the frozen analysis dataset, all analysis scripts, derived results, the freeze manifests, and the NHANES modules required to rerun 10 of 12 pipeline steps offline.
 
+## Current submission package (JAHA v1.21.7) — start here
+
+**`Reproducibility_复现_v1.02/`** is the self-contained reproduction package for the current manuscript submission (JAHA v1.21.7). It needs only Python 3.13 and R 4.6, reads only files inside the folder (no NHANES XPT download, no absolute paths), and regenerates every reported number and the submitted figure PNGs:
+
+```bash
+cd Reproducibility_复现_v1.02
+pip install -r requirements.txt
+python run_all.py      # 13 steps, checks key numbers; figures -> 作图/输出/
+```
+
+Verified from a clean copy (with `输入/` removed): all 13 steps PASS. The directories below (`第三次冻结_v1.00/`, `CD投稿包复现_v1.17/`, …) are retained as historical and validation material; the sections below describe that earlier full-package layout.
+
 ## Package map
 
 ```
