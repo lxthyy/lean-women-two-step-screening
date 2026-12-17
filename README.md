@@ -1,8 +1,8 @@
-# Reproducibility package — Who is missed in two-step diabetes screening?
+# Reproducibility package — Cardiovascular-kidney-metabolic stage and mortality in undiagnosed diabetes missed by first-line screening
 
 This package reproduces the analyses of:
 
-> *Who is missed in two-step diabetes screening? Eligibility versus detection, NHANES 2005–2016*
+> *Cardiovascular-kidney-metabolic stage and mortality in undiagnosed diabetes missed by first-line screening: a nationwide cohort study*
 
 It contains the frozen analysis dataset, all analysis scripts, derived results, the freeze manifests, and the NHANES modules required to rerun 10 of 12 pipeline steps offline.
 

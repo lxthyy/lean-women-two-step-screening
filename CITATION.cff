@@ -1,6 +1,6 @@
 ﻿cff-version: 1.2.0
 message: "If you use this code or the frozen analytic dataset, please cite the article below."
-title: "Reproducibility package for: Who is missed in two-step diabetes screening? Eligibility versus detection, NHANES 2005-2016"
+title: "Reproducibility package for: Cardiovascular-kidney-metabolic stage and mortality in undiagnosed diabetes missed by first-line screening: a nationwide cohort study"
 type: software
 authors:
   - family-names: Li
@@ -11,9 +11,9 @@ year: 2026
 version: "1.0.0"
 abstract: >-
   Frozen analytic dataset, analysis scripts, and derived results for a cross-sectional
-  analysis of NHANES 2005-2016 that decomposes the sex difference in under-detection of
-  undiagnosed diabetes into eligibility and detection components. run_all.py --fast
-  reproduces the frozen results and verifies their SHA-256 checksums.
+  analysis of NHANES 2005-2016 of undiagnosed diabetes invisible to fasting glucose and
+  HbA1c, its cardiovascular-kidney-metabolic stage, and 10-year mortality.
+  run_all.py --fast reproduces the frozen results and verifies their SHA-256 checksums.
 keywords:
   - undiagnosed diabetes
   - screening
